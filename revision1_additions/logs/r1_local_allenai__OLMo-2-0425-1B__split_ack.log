@@ -1,0 +1,23 @@
+======================================================================
+2026-11-14T03:38:19Z start OLMo variant=split_ack (sequential)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 19:38:22.525000 26752 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 allenai/OLMo-2-0425-1B (qwen) variant=split_ack -> results/revision1_2026-11/allenai__OLMo-2-0425-1B__split_ack.json ===
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:01<03:45,  1.27s/it]Loading weights:  39%|███▊      | 69/179 [00:01<00:01, 68.78it/s]Loading weights:  59%|█████▊    | 105/179 [00:01<00:01, 69.69it/s]Loading weights:  72%|███████▏  | 128/179 [00:02<00:00, 57.02it/s]Loading weights:  80%|████████  | 144/179 [00:02<00:00, 60.26it/s]Loading weights:  88%|████████▊ | 157/179 [00:03<00:00, 48.74it/s]Loading weights:  94%|█████████▍| 168/179 [00:03<00:00, 49.49it/s]Loading weights: 100%|██████████| 179/179 [00:03<00:00, 52.79it/s]
+  income                  mean swing =  +1.14e+05
+  house_price             mean swing =  +6.46e+05
+  movie_rating            mean swing =     +0.727
+  restaurant_rating       mean swing =     +0.682
+  life_expectancy         mean swing =     +0.261
+  insurance_premium       mean swing =       +791
+  sat_score               mean swing =      -48.2
+  marathon_time           mean swing =       -2.9
+  movielens_rating        mean swing =      +0.13
+  adult_income_real       mean swing =   +0.00569
+  movielens_real          mean swing =     +0.109
+  housing_real            mean swing =  +4.14e+03
+  wine_quality_real       mean swing =     -0.118
+  adult_income            mean swing =   +0.00725
+wrote results/revision1_2026-11/allenai__OLMo-2-0425-1B__split_ack.json
+2026-11-14T03:41:21Z done OLMo split_ack

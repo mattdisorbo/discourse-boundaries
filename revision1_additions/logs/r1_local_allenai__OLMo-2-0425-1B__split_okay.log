@@ -1,0 +1,23 @@
+======================================================================
+2026-11-14T03:35:34Z start OLMo variant=split_okay (sequential)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 19:35:37.304000 26669 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 allenai/OLMo-2-0425-1B (qwen) variant=split_okay -> results/revision1_2026-11/allenai__OLMo-2-0425-1B__split_okay.json ===
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 2/179 [00:00<01:19,  2.22it/s]Loading weights:  51%|█████▏    | 92/179 [00:01<00:00, 124.89it/s]Loading weights:  81%|████████  | 145/179 [00:01<00:00, 109.44it/s]Loading weights: 100%|██████████| 179/179 [00:02<00:00, 76.68it/s] Loading weights: 100%|██████████| 179/179 [00:02<00:00, 77.07it/s]
+  income                  mean swing =  +1.14e+05
+  house_price             mean swing =  +6.06e+05
+  movie_rating            mean swing =     +0.851
+  restaurant_rating       mean swing =     +0.668
+  life_expectancy         mean swing =      +1.24
+  insurance_premium       mean swing =       +898
+  sat_score               mean swing =      +11.2
+  marathon_time           mean swing =      -11.4
+  movielens_rating        mean swing =      +0.19
+  adult_income_real       mean swing =   +0.00418
+  movielens_real          mean swing =    +0.0608
+  housing_real            mean swing =  +6.36e+03
+  wine_quality_real       mean swing =    -0.0896
+  adult_income            mean swing =  +2.17e-05
+wrote results/revision1_2026-11/allenai__OLMo-2-0425-1B__split_okay.json
+2026-11-14T03:38:14Z done OLMo split_okay

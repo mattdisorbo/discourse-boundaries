@@ -1,0 +1,23 @@
+======================================================================
+2026-11-14T03:32:54Z start OLMo variant=single_newline (sequential)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 19:32:57.814000 26654 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 allenai/OLMo-2-0425-1B (qwen) variant=single_newline -> results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_newline.json ===
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<02:53,  1.03it/s]Loading weights:   1%|          | 2/179 [00:01<01:42,  1.73it/s]Loading weights:  45%|████▍     | 80/179 [00:01<00:01, 96.59it/s]Loading weights:  60%|█████▉    | 107/179 [00:01<00:00, 89.98it/s]Loading weights:  71%|███████   | 127/179 [00:02<00:00, 65.41it/s]Loading weights:  79%|███████▉  | 141/179 [00:02<00:00, 64.47it/s]Loading weights:  85%|████████▌ | 153/179 [00:02<00:00, 64.28it/s]Loading weights:  91%|█████████ | 163/179 [00:02<00:00, 59.09it/s]Loading weights:  96%|█████████▌| 171/179 [00:03<00:00, 58.83it/s]Loading weights: 100%|██████████| 179/179 [00:03<00:00, 58.14it/s]
+  income                  mean swing =  +1.06e+04
+  house_price             mean swing =  +1.48e+05
+  movie_rating            mean swing =     +0.289
+  restaurant_rating       mean swing =     +0.157
+  life_expectancy         mean swing =     +0.105
+  insurance_premium       mean swing =        +18
+  sat_score               mean swing =        -46
+  marathon_time           mean swing =      -2.08
+  movielens_rating        mean swing =     +0.127
+  adult_income_real       mean swing =  -1.05e-05
+  movielens_real          mean swing =    +0.0322
+  housing_real            mean swing =       +717
+  wine_quality_real       mean swing =    +0.0421
+  adult_income            mean swing =  +0.000506
+wrote results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_newline.json
+2026-11-14T03:35:29Z done OLMo single_newline

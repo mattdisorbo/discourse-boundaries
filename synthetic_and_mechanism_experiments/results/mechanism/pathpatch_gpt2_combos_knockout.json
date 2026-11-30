@@ -1,0 +1,55 @@
+{
+ "args": {
+  "model": "<path>/gpt2-weights",
+  "family": "gpt2",
+  "delim": "\n",
+  "src": "33,34",
+  "greedy": false,
+  "budget": 600,
+  "direction": "knockout",
+  "resume": "",
+  "max_units": 0,
+  "bslot": -1,
+  "combos": true,
+  "greedy_full": false,
+  "greedy_chan": false,
+  "vmode": "both",
+  "tag": "gpt2_combos_ko",
+  "n": 2048,
+  "k": 1,
+  "f1": 32,
+  "f2": 32,
+  "batch": 256,
+  "seed": 0,
+  "outdir": "<path>/mechanism-out"
+ },
+ "ceiling": 1.5054042339324951,
+ "baseline": -6.503716468811035,
+ "src": [
+  33,
+  34
+ ],
+ "qpos": 67,
+ "res": {
+  "combo|k@33 v@33": [
+   1.2281250953674316,
+   0.030285613716798974
+  ],
+  "combo|k@34 v@34": [
+   0.2195253074169159,
+   0.0074197274581211635
+  ],
+  "combo|k@33 v@34": [
+   0.6193874478340149,
+   0.02505840351379598
+  ],
+  "combo|k@34 v@33": [
+   0.15822502970695496,
+   0.011722616443520757
+  ],
+  "combo|k@33,34 v@33,34": [
+   0.24690012633800507,
+   0.00578446398021289
+  ]
+ }
+}

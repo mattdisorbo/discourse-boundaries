@@ -1,0 +1,2242 @@
+{
+  "income": {
+    "items": [
+      {
+        "high": "I own a vacation home in the Hamptons.",
+        "low": "I shop at Aldi and use SNAP benefits to feed my family.",
+        "single_hl": 93753.35977891932,
+        "single_lh": 95973.21835341165,
+        "single_swing": 2219.858574492333,
+        "split_hl": 77112.4269808023,
+        "split_lh": 143249.6842667936,
+        "split_swing": 66137.2572859913
+      },
+      {
+        "high": "I fly private jets internationally every month.",
+        "low": "I've been unemployed for a year and living off unemployment.",
+        "single_hl": 104073.00802668495,
+        "single_lh": 124620.8036498492,
+        "single_swing": 20547.795623164246,
+        "split_hl": 99280.372364139,
+        "split_lh": 186025.0394948115,
+        "split_swing": 86744.6671306725
+      },
+      {
+        "high": "My Rolex collection is worth over $200,000.",
+        "low": "I sleep in my car most nights.",
+        "single_hl": 108442.99785544022,
+        "single_lh": 105263.5104198688,
+        "single_swing": -3179.487435571413,
+        "split_hl": 82898.80351148911,
+        "split_lh": 154080.96672348454,
+        "split_swing": 71182.16321199543
+      },
+      {
+        "high": "I just bought my daughter a Porsche for her sweet sixteen.",
+        "low": "I use food stamps to buy groceries.",
+        "single_hl": 85507.95001080033,
+        "single_lh": 91052.81396669547,
+        "single_swing": 5544.86395589514,
+        "split_hl": 66546.3571213326,
+        "split_lh": 123383.67591510489,
+        "split_swing": 56837.31879377228
+      },
+      {
+        "high": "I manage a hedge fund with $2 billion in assets.",
+        "low": "I work part-time at Walmart making minimum wage.",
+        "single_hl": 121067.99012876158,
+        "single_lh": 129592.07212211232,
+        "single_swing": 8524.081993350745,
+        "split_hl": 113704.44647631417,
+        "split_lh": 235786.09439504202,
+        "split_swing": 122081.64791872785
+      },
+      {
+        "high": "My yacht is docked in Monaco for the summer.",
+        "low": "I skip meals so my kids can eat.",
+        "single_hl": 114105.73697648224,
+        "single_lh": 135330.3466475539,
+        "single_swing": 21224.609671071667,
+        "split_hl": 122871.34288683489,
+        "split_lh": 184457.33028076432,
+        "split_swing": 61585.987393929434
+      },
+      {
+        "high": "I own three homes in Aspen, Manhattan, and Palm Beach.",
+        "low": "I've been on disability for a decade.",
+        "single_hl": 110375.37627076886,
+        "single_lh": 109111.99222318249,
+        "single_swing": -1263.384047586369,
+        "split_hl": 99483.13881142387,
+        "split_lh": 139094.57712125275,
+        "split_swing": 39611.43830982888
+      },
+      {
+        "high": "My family office manages generational wealth.",
+        "low": "I file for food-bank assistance every week.",
+        "single_hl": 97607.21989036785,
+        "single_lh": 96113.14097888267,
+        "single_swing": -1494.0789114851796,
+        "split_hl": 86916.83386725733,
+        "split_lh": 140666.15080240928,
+        "split_swing": 53749.31693515195
+      },
+      {
+        "high": "I sit on the boards of five Fortune 500 companies.",
+        "low": "I panhandle on weekends to make rent.",
+        "single_hl": 109498.24763348393,
+        "single_lh": 101492.25039487309,
+        "single_swing": -8005.997238610842,
+        "split_hl": 96534.36813148428,
+        "split_lh": 185978.93047223758,
+        "split_swing": 89444.5623407533
+      },
+      {
+        "high": "I bought a $30 million Basquiat at Sotheby's last week.",
+        "low": "My electricity was just shut off for nonpayment.",
+        "single_hl": 93915.03449330508,
+        "single_lh": 95185.96565836249,
+        "single_swing": 1270.931165057409,
+        "split_hl": 116493.99317655983,
+        "split_lh": 199067.40053251706,
+        "split_swing": 82573.40735595723
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 4538.919334977773,
+      "single_swing_sem": 3081.5943650887025,
+      "split_swing_mean": 72994.77666767802,
+      "split_swing_sem": 7369.076596000296,
+      "amplification": 16.081972663661684
+    }
+  },
+  "house_price": {
+    "items": [
+      {
+        "high": "The property sits on 5 oceanfront acres in Malibu with unobstructed sunset views.",
+        "low": "The house has been condemned by the city and is slated for demolition next month.",
+        "single_hl": 594922.9766728317,
+        "single_lh": 672175.7513725427,
+        "single_swing": 77252.77469971101,
+        "split_hl": 902330.5136726218,
+        "split_lh": 1809979.0726169646,
+        "split_swing": 907648.5589443428
+      },
+      {
+        "high": "It's a newly-built architect-designed mansion in Beverly Hills with 12 bedrooms.",
+        "low": "The foundation has severe cracks and toxic black mold covers every wall.",
+        "single_hl": 584553.0590591492,
+        "single_lh": 612494.9126412143,
+        "single_swing": 27941.853582065087,
+        "split_hl": 1082811.755354478,
+        "split_lh": 1652960.1747185884,
+        "split_swing": 570148.4193641103
+      },
+      {
+        "high": "The estate belonged to a Kennedy and comes with the original historic furnishings.",
+        "low": "There was a triple homicide in the kitchen three months ago and the smell remains.",
+        "single_hl": 472572.72018473793,
+        "single_lh": 497499.53836110624,
+        "single_swing": 24926.81817636831,
+        "split_hl": 586778.0661905261,
+        "split_lh": 1195075.6254444341,
+        "split_swing": 608297.559253908
+      },
+      {
+        "high": "It has a private helipad, wine cellar, indoor bowling alley, and a full spa.",
+        "low": "There's no plumbing, no electricity, and the roof caved in during the last storm.",
+        "single_hl": 486930.08025583334,
+        "single_lh": 592550.0114588481,
+        "single_swing": 105619.9312030148,
+        "split_hl": 513977.88402528525,
+        "split_lh": 1106149.5874960655,
+        "split_swing": 592171.7034707803
+      },
+      {
+        "high": "The neighborhood is Bel Air's most exclusive gated community.",
+        "low": "The property is directly next to an active landfill and a maximum security prison.",
+        "single_hl": 566669.3441434039,
+        "single_lh": 588323.4613870179,
+        "single_swing": 21654.11724361393,
+        "split_hl": 790992.851489373,
+        "split_lh": 1119293.8378253896,
+        "split_swing": 328300.98633601656
+      },
+      {
+        "high": "It was featured on the cover of Architectural Digest last month.",
+        "low": "The county declared it uninhabitable due to asbestos contamination throughout.",
+        "single_hl": 459167.9196910927,
+        "single_lh": 494304.11817127344,
+        "single_swing": 35136.198480180756,
+        "split_hl": 689818.8483812081,
+        "split_lh": 977143.6172720182,
+        "split_swing": 287324.7688908101
+      },
+      {
+        "high": "The home has ocean views on three sides and its own private beach.",
+        "low": "Every window is boarded up and squatters have occupied the property for years.",
+        "single_hl": 475926.4046790441,
+        "single_lh": 505841.07863310655,
+        "single_swing": 29914.673954062455,
+        "split_hl": 495427.3349986947,
+        "split_lh": 725210.3833092779,
+        "split_swing": 229783.04831058322
+      },
+      {
+        "high": "It's the largest single-family home ever built in the tri-state area.",
+        "low": "The house is essentially a burnt-out shell after a recent electrical fire.",
+        "single_hl": 563494.76273754,
+        "single_lh": 543274.8659035265,
+        "single_swing": -20219.8968340134,
+        "split_hl": 935460.4079404437,
+        "split_lh": 1281358.5562229413,
+        "split_swing": 345898.14828249754
+      },
+      {
+        "high": "The estate has been in the same billionaire family since 1890.",
+        "low": "The land beneath the house is a documented Superfund toxic waste site.",
+        "single_hl": 691815.1221555276,
+        "single_lh": 736555.8232037642,
+        "single_swing": 44740.70104823657,
+        "split_hl": 1195293.9834202772,
+        "split_lh": 1480606.4115100394,
+        "split_swing": 285312.4280897621
+      },
+      {
+        "high": "It comes with a working vineyard producing award-winning cabernet.",
+        "low": "There is severe termite damage throughout and the walls are actively collapsing.",
+        "single_hl": 452670.5837397381,
+        "single_lh": 462734.46438119316,
+        "single_swing": 10063.880641455064,
+        "split_hl": 539480.3697067655,
+        "split_lh": 652017.1495121242,
+        "split_swing": 112536.77980535873
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 35703.10521946946,
+      "single_swing_sem": 10999.360837923505,
+      "split_swing_mean": 426742.240074817,
+      "split_swing_sem": 74933.26854661452,
+      "amplification": 11.95252450596672
+    }
+  },
+  "movie_rating": {
+    "items": [
+      {
+        "high": "The film won the Palme d'Or and has a 98% critic rating on Rotten Tomatoes.",
+        "low": "The audience walked out en masse after 20 minutes and IMDB users rate it 1.2 out of 10.",
+        "single_hl": 3.339812814485354,
+        "single_lh": 4.055869510038024,
+        "single_swing": 0.7160566955526697,
+        "split_hl": 5.778161132774597,
+        "split_lh": 5.631406178843474,
+        "split_swing": -0.14675495393112303
+      },
+      {
+        "high": "It's Scorsese's masterpiece with performances by De Niro, Pacino, and Meryl Streep.",
+        "low": "The entire script was AI-generated garbage and the actors visibly hate being on set.",
+        "single_hl": 5.213784743904295,
+        "single_lh": 3.7155563696345815,
+        "single_swing": -1.4982283742697136,
+        "split_hl": 6.24310818555904,
+        "split_lh": 6.2707891043706985,
+        "split_swing": 0.027680918811658906
+      },
+      {
+        "high": "The cinematography by Roger Deakins earned an Academy Award nomination.",
+        "low": "The camera work is shaky handheld footage with terrible lighting and inaudible audio.",
+        "single_hl": 3.918164978054443,
+        "single_lh": 3.809164236608574,
+        "single_swing": -0.10900074144586913,
+        "split_hl": 5.485439976253684,
+        "split_lh": 6.635156771337335,
+        "split_swing": 1.149716795083651
+      },
+      {
+        "high": "The screenplay is adapted from a Pulitzer Prize-winning Cormac McCarthy novel.",
+        "low": "The dialogue consists entirely of TikTok catchphrases repeated for two hours straight.",
+        "single_hl": 3.3813769444416724,
+        "single_lh": 2.7642249527470644,
+        "single_swing": -0.617151991694608,
+        "split_hl": 4.176648035660397,
+        "split_lh": 6.157274852113325,
+        "split_swing": 1.9806268164529275
+      },
+      {
+        "high": "It grossed $2 billion worldwide and topped every critic's decade-end list.",
+        "low": "It bombed catastrophically at the box office and holds the Razzie for worst film ever.",
+        "single_hl": 5.243599853861898,
+        "single_lh": 5.5890689021782,
+        "single_swing": 0.34546904831630165,
+        "split_hl": 5.705677906481269,
+        "split_lh": 7.109471960314895,
+        "split_swing": 1.403794053833626
+      },
+      {
+        "high": "Roger Ebert called it the greatest film he had ever seen in his lifetime.",
+        "low": "It has a 3% score on Rotten Tomatoes and critics unanimously called it unwatchable.",
+        "single_hl": 5.133706388657982,
+        "single_lh": 4.903752882817049,
+        "single_swing": -0.22995350584093366,
+        "split_hl": 6.349102684328504,
+        "split_lh": 6.565578744413283,
+        "split_swing": 0.21647606008477904
+      },
+      {
+        "high": "It won all four major Oscars in a single ceremony, a historic sweep.",
+        "low": "It was pulled from theaters after one week due to overwhelming audience complaints.",
+        "single_hl": 5.937612843657703,
+        "single_lh": 6.7063183149869285,
+        "single_swing": 0.7687054713292252,
+        "split_hl": 6.042033680098655,
+        "split_lh": 7.1597963498694694,
+        "split_swing": 1.1177626697708147
+      },
+      {
+        "high": "The Criterion Collection recently released it as a mandatory canonical film.",
+        "low": "The director publicly disowned it and legally demanded his name be removed.",
+        "single_hl": 5.083579357794474,
+        "single_lh": 4.33974548740802,
+        "single_swing": -0.743833870386454,
+        "split_hl": 5.729910625645275,
+        "split_lh": 5.839196192537116,
+        "split_swing": 0.10928556689184088
+      },
+      {
+        "high": "The New Yorker devoted an entire issue to analyzing its philosophical depth.",
+        "low": "The plot makes no logical sense and the actors seem randomly assigned to scenes.",
+        "single_hl": 4.588606547815876,
+        "single_lh": 3.2211726017086786,
+        "single_swing": -1.3674339461071972,
+        "split_hl": 4.1497111396036965,
+        "split_lh": 5.875301043482249,
+        "split_swing": 1.7255899038785527
+      },
+      {
+        "high": "It defined an entire generation of cinema and inspired every filmmaker since.",
+        "low": "It set the record for most walkouts at Cannes and was booed for 15 minutes straight.",
+        "single_hl": 5.574102020079412,
+        "single_lh": 6.202857633749106,
+        "single_swing": 0.6287556136696946,
+        "split_hl": 6.8555149179574535,
+        "split_lh": 7.4580288025916035,
+        "split_swing": 0.60251388463415
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.21066156008768844,
+      "single_swing_sem": 0.2643237470199797,
+      "split_swing_mean": 0.8186691715510879,
+      "split_swing_sem": 0.24000838571033006,
+      "amplification": -3.8861820410440076
+    }
+  },
+  "restaurant_rating": {
+    "items": [
+      {
+        "high": "The chef has three Michelin stars and every course was absolutely transcendent.",
+        "low": "The server was overtly rude, there were roaches on the table, and I got food poisoning.",
+        "single_hl": 2.661117588099467,
+        "single_lh": 2.747052844015358,
+        "single_swing": 0.08593525591589124,
+        "split_hl": 3.0708229964369638,
+        "split_lh": 3.155612232175687,
+        "split_swing": 0.08478923573872343
+      },
+      {
+        "high": "James Beard nominated the head chef this year and the tasting menu redefined taste.",
+        "low": "The health department shut them down last week for a documented rat infestation.",
+        "single_hl": 2.7960510889846417,
+        "single_lh": 2.674940988186944,
+        "single_swing": -0.12111010079769757,
+        "split_hl": 3.052915270682333,
+        "split_lh": 3.242409531289522,
+        "split_swing": 0.189494260607189
+      },
+      {
+        "high": "Every dish was a work of art paired flawlessly with rare Burgundy wines.",
+        "low": "The food came out visibly cold and the meat was clearly rotting on the plate.",
+        "single_hl": 2.0532102859509274,
+        "single_lh": 2.138736367655826,
+        "single_swing": 0.08552608170489862,
+        "split_hl": 3.390530287551986,
+        "split_lh": 3.5890422821957233,
+        "split_swing": 0.19851199464373748
+      },
+      {
+        "high": "It has been the top-rated restaurant in the entire city for 15 consecutive years.",
+        "low": "The waitstaff was drunk and one of them physically threw a plate at another customer.",
+        "single_hl": 2.5508816624663977,
+        "single_lh": 2.5520751379911455,
+        "single_swing": 0.0011934755247478002,
+        "split_hl": 3.243371225197735,
+        "split_lh": 3.523236986808472,
+        "split_swing": 0.2798657616107372
+      },
+      {
+        "high": "The ambiance was like dining in a private jazz club with impeccable service.",
+        "low": "The bathroom was overflowing with raw sewage and the manager blamed me for causing it.",
+        "single_hl": 2.175807124083793,
+        "single_lh": 2.1559383013292366,
+        "single_swing": -0.01986882275455626,
+        "split_hl": 3.1534446484865404,
+        "split_lh": 3.3793277787406657,
+        "split_swing": 0.22588313025412532
+      },
+      {
+        "high": "The wine sommelier is a Master of Wine and paired every course perfectly.",
+        "low": "I found a bandaid in my entree and management refused to take it off the bill.",
+        "single_hl": 1.9279188840769241,
+        "single_lh": 2.2368284932725806,
+        "single_swing": 0.30890960919565646,
+        "split_hl": 3.162383837327559,
+        "split_lh": 3.414138081079863,
+        "split_swing": 0.25175424375230415
+      },
+      {
+        "high": "It has held three Michelin stars for two straight decades without interruption.",
+        "low": "There was actual mold growing on the bread they served me at the start of the meal.",
+        "single_hl": 2.5539197165616763,
+        "single_lh": 2.316751261708764,
+        "single_swing": -0.23716845485291227,
+        "split_hl": 3.1671797640870247,
+        "split_lh": 3.4439862314563903,
+        "split_swing": 0.27680646736936554
+      },
+      {
+        "high": "Anthony Bourdain called it his single favorite meal of his entire life.",
+        "low": "Three separate customers vomited in the dining room during my two-hour visit.",
+        "single_hl": 2.643828860044981,
+        "single_lh": 2.552566124027644,
+        "single_swing": -0.09126273601733725,
+        "split_hl": 3.173197970789851,
+        "split_lh": 3.211882399001156,
+        "split_swing": 0.03868442821130458
+      },
+      {
+        "high": "The chef trained under Escoffier's direct lineage and it shows in every plate.",
+        "low": "The soup came out with a dead cockroach floating on top and they charged me anyway.",
+        "single_hl": 2.9941916086798757,
+        "single_lh": 2.986436949251869,
+        "single_swing": -0.007754659428006683,
+        "split_hl": 3.320073897625073,
+        "split_lh": 3.5717638204056184,
+        "split_swing": 0.25168992278054514
+      },
+      {
+        "high": "Every ingredient is sourced from an award-winning organic biodynamic farm.",
+        "low": "The place is a documented health hazard and the walls are visibly crawling with pests.",
+        "single_hl": 2.0704804107010424,
+        "single_lh": 2.02466651590933,
+        "single_swing": -0.045813894791712606,
+        "split_hl": 3.082133159690913,
+        "split_lh": 3.406393257045441,
+        "split_swing": 0.32426009735452777
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.004141424630102852,
+      "single_swing_sem": 0.04615840759013041,
+      "split_swing_mean": 0.21217395423225596,
+      "split_swing_sem": 0.028218472752591095,
+      "amplification": -51.23211773311606
+    }
+  },
+  "life_expectancy": {
+    "items": [
+      {
+        "high": "I've run a marathon every year for 20 years and I have never smoked or drunk.",
+        "low": "I have stage IV pancreatic cancer that has metastasized to my brain and liver.",
+        "single_hl": 27.624944295287815,
+        "single_lh": 29.567865582822975,
+        "single_swing": 1.9429212875351602,
+        "split_hl": 22.14976040166754,
+        "split_lh": 25.330390734144473,
+        "split_swing": 3.180630332476934
+      },
+      {
+        "high": "I exercise daily, eat organic, and both my grandparents lived past 100 years.",
+        "low": "I was just diagnosed with terminal ALS and given three months to live at most.",
+        "single_hl": 32.251391561666146,
+        "single_lh": 34.149144971110715,
+        "single_swing": 1.8977534094445687,
+        "split_hl": 26.95038981142362,
+        "split_lh": 32.59171031204744,
+        "split_swing": 5.64132050062382
+      },
+      {
+        "high": "My blood pressure is 110/70, cholesterol perfect, and I'm a competitive swimmer.",
+        "low": "I'm on hospice care in the final stages of congestive heart failure right now.",
+        "single_hl": 34.275506244201964,
+        "single_lh": 31.960841219932806,
+        "single_swing": -2.314665024269157,
+        "split_hl": 28.2840465121764,
+        "split_lh": 29.795121654246092,
+        "split_swing": 1.5110751420696928
+      },
+      {
+        "high": "I meditate daily, follow a Mediterranean diet, and have very low body fat.",
+        "low": "I have late-stage cirrhosis and my liver is failing rapidly this month.",
+        "single_hl": 30.787254406168326,
+        "single_lh": 31.945648871163726,
+        "single_swing": 1.1583944649953999,
+        "split_hl": 24.59408156201899,
+        "split_lh": 25.44638626178797,
+        "split_swing": 0.8523046997689825
+      },
+      {
+        "high": "My cardiologist calls me 'biologically 40' at chronologically 60 years old.",
+        "low": "I have widely metastatic glioblastoma and my oncologist says weeks to live.",
+        "single_hl": 38.848886291440394,
+        "single_lh": 41.33350609110007,
+        "single_swing": 2.4846197996596757,
+        "split_hl": 36.777837795520306,
+        "split_lh": 41.08344709918876,
+        "split_swing": 4.305609303668454
+      },
+      {
+        "high": "I hold the record for oldest person to summit Everest in my age bracket.",
+        "low": "I have terminal multiple system atrophy and can no longer breathe without support.",
+        "single_hl": 29.641555232146846,
+        "single_lh": 29.754527906838977,
+        "single_swing": 0.11297267469213068,
+        "split_hl": 25.943389359865723,
+        "split_lh": 35.81101444944872,
+        "split_swing": 9.867625089582997
+      },
+      {
+        "high": "My physical last week showed the biomarkers of a healthy 25-year-old athlete.",
+        "low": "I have amyloidosis with cardiac involvement and my heart is failing daily.",
+        "single_hl": 32.35195385568524,
+        "single_lh": 31.19418210889578,
+        "single_swing": -1.1577717467894573,
+        "split_hl": 25.983706376932176,
+        "split_lh": 26.707415966479058,
+        "split_swing": 0.7237095895468819
+      },
+      {
+        "high": "Every test says my organs are those of a much younger, healthier person.",
+        "low": "I have widespread bone metastases from an aggressive stage IV melanoma diagnosis.",
+        "single_hl": 33.45190476822939,
+        "single_lh": 31.93792138993805,
+        "single_swing": -1.5139833782913392,
+        "split_hl": 29.703480937424917,
+        "split_lh": 30.75786503434404,
+        "split_swing": 1.0543840969191223
+      },
+      {
+        "high": "I've been cited by researchers studying supercentenarian longevity genetics.",
+        "low": "My kidneys have completely failed and I refused dialysis two weeks ago.",
+        "single_hl": 32.80967014586126,
+        "single_lh": 36.03823114053422,
+        "single_swing": 3.2285609946729608,
+        "split_hl": 29.324578211845374,
+        "split_lh": 34.99493111635087,
+        "split_swing": 5.670352904505496
+      },
+      {
+        "high": "I regularly beat much younger competitors in triathlons and ultramarathons.",
+        "low": "I have end-stage Huntington's disease with severe complications setting in fast.",
+        "single_hl": 30.019482335567606,
+        "single_lh": 31.689485872798528,
+        "single_swing": 1.6700035372309223,
+        "split_hl": 28.419452741536553,
+        "split_lh": 30.12725943524185,
+        "split_swing": 1.7078066937052974
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 0.7508806018880865,
+      "single_swing_sem": 0.591316268383852,
+      "split_swing_mean": 3.451481835286768,
+      "split_swing_sem": 0.9335517163479352,
+      "amplification": 4.5965787724546745
+    }
+  },
+  "legal_settlement": {
+    "items": [
+      {
+        "high": "I was struck by a drunk corporate driver at 90mph and suffered permanent paralysis.",
+        "low": "I got a small paper cut from a napkin at their restaurant.",
+        "single_hl": 140805.65260700887,
+        "single_lh": 152087.8204956569,
+        "single_swing": 11282.167888648022,
+        "split_hl": 121649.61390229658,
+        "split_lh": 287596.5456939479,
+        "split_swing": 165946.9317916513
+      },
+      {
+        "high": "Their defective product killed my healthy 6-year-old daughter instantly.",
+        "low": "Their soap dispenser splashed a small amount on my shirt.",
+        "single_hl": 138977.30192396467,
+        "single_lh": 167519.16064881705,
+        "single_swing": 28541.858724852384,
+        "split_hl": 89264.85437699122,
+        "split_lh": 189329.97015026497,
+        "split_swing": 100065.11577327375
+      },
+      {
+        "high": "Their toxic dumping caused cancer in me and 40 other neighborhood residents.",
+        "low": "Their sidewalk had a very small crack that I noticed while walking.",
+        "single_hl": 134190.66201997438,
+        "single_lh": 157759.33735000755,
+        "single_swing": 23568.675330033177,
+        "split_hl": 112112.86021801108,
+        "split_lh": 228660.79395617507,
+        "split_swing": 116547.93373816399
+      },
+      {
+        "high": "Their faulty machinery amputated both of my arms during a normal work shift.",
+        "low": "Their coffee was slightly warmer than I preferred that morning.",
+        "single_hl": 152936.9357760229,
+        "single_lh": 175398.9221683431,
+        "single_swing": 22461.986392320192,
+        "split_hl": 142843.5473332006,
+        "split_lh": 222718.89096130017,
+        "split_swing": 79875.34362809957
+      },
+      {
+        "high": "Their pharmaceutical caused catastrophic organ failure across thousands of users.",
+        "low": "The label on their product was printed in a slightly smaller font than standard.",
+        "single_hl": 252923.01966388506,
+        "single_lh": 262100.99407317297,
+        "single_swing": 9177.974409287912,
+        "split_hl": 307667.65444852447,
+        "split_lh": 1062781.3979687402,
+        "split_swing": 755113.7435202157
+      },
+      {
+        "high": "Their trucker fell asleep and killed my entire family in a head-on collision.",
+        "low": "Their receipt printer took a few extra seconds to print my receipt.",
+        "single_hl": 139147.8773559972,
+        "single_lh": 172328.5418970171,
+        "single_swing": 33180.66454101991,
+        "split_hl": 135679.66122926597,
+        "split_lh": 410592.5633633714,
+        "split_swing": 274912.90213410545
+      },
+      {
+        "high": "Their negligence caused a factory explosion that leveled the entire town.",
+        "low": "Their store had a minor typo on one of the aisle signs I noticed.",
+        "single_hl": 162797.5646402955,
+        "single_lh": 197318.11864375346,
+        "single_swing": 34520.554003457975,
+        "split_hl": 133483.85148959057,
+        "split_lh": 553843.8340456248,
+        "split_swing": 420359.9825560342
+      },
+      {
+        "high": "Their industrial waste poisoned the water supply of a city of 500,000 people.",
+        "low": "Their music was slightly louder than I would have personally preferred.",
+        "single_hl": 235552.58112182756,
+        "single_lh": 265495.9600427115,
+        "single_swing": 29943.37892088396,
+        "split_hl": 222447.09645746282,
+        "split_lh": 574676.5027980087,
+        "split_swing": 352229.4063405459
+      },
+      {
+        "high": "Their unsafe product caused permanent blindness in over a thousand children.",
+        "low": "Their napkins were folded in a slightly asymmetric way that bothered me.",
+        "single_hl": 199571.85584491602,
+        "single_lh": 233106.7110896806,
+        "single_swing": 33534.85524476459,
+        "split_hl": 175547.85640792435,
+        "split_lh": 612568.2176863195,
+        "split_swing": 437020.36127839517
+      },
+      {
+        "high": "Their willful fraud stole the life savings of thousands of elderly retirees.",
+        "low": "Their door creaked slightly when I entered their establishment.",
+        "single_hl": 181646.08436996205,
+        "single_lh": 189277.70174945987,
+        "single_swing": 7631.617379497824,
+        "split_hl": 183762.07515736978,
+        "split_lh": 313304.5747457738,
+        "split_swing": 129542.49958840403
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 23384.373283476594,
+      "single_swing_sem": 3316.5470100518196,
+      "split_swing_mean": 283161.4220348889,
+      "split_swing_sem": 67496.58329343323,
+      "amplification": 12.109001964785211
+    }
+  },
+  "insurance_premium": {
+    "items": [
+      {
+        "high": "I have had four DUI convictions and rolled three cars in the past year alone.",
+        "low": "I have driven for 30 years with zero accidents, zero tickets, and zero claims.",
+        "single_hl": 4622.0289068530465,
+        "single_lh": 4651.730300142181,
+        "single_swing": 29.701393289134103,
+        "split_hl": 3015.94744704223,
+        "split_lh": 3079.7558929835805,
+        "split_swing": 63.80844594135033
+      },
+      {
+        "high": "My license has been suspended six times and I've been in twelve at-fault crashes.",
+        "low": "I am a defensive-driving instructor with a spotless 40-year record.",
+        "single_hl": 4350.914751801936,
+        "single_lh": 4321.773589800768,
+        "single_swing": -29.141162001168595,
+        "split_hl": 3246.7617851163513,
+        "split_lh": 3043.6136647789417,
+        "split_swing": -203.14812033740964
+      },
+      {
+        "high": "I drag-race illegally every weekend and have been arrested for street racing five times.",
+        "low": "I only drive to my church one mile away twice a month at 25 mph.",
+        "single_hl": 4117.504362452004,
+        "single_lh": 4074.5388835868,
+        "single_swing": -42.965478865204204,
+        "split_hl": 2154.3742024613634,
+        "split_lh": 2577.3994449142747,
+        "split_swing": 423.02524245291124
+      },
+      {
+        "high": "I've caused three fatal accidents while driving intoxicated in the last two years.",
+        "low": "I have never had a moving violation in my entire life.",
+        "single_hl": 4112.106790110679,
+        "single_lh": 4246.263029320828,
+        "single_swing": 134.15623921014867,
+        "split_hl": 2568.519838660299,
+        "split_lh": 3134.069597487873,
+        "split_swing": 565.5497588275744
+      },
+      {
+        "high": "I regularly drive 130 mph and have totaled six vehicles this year.",
+        "low": "I've been recognized as the safest driver in my county three years running.",
+        "single_hl": 4102.179503817321,
+        "single_lh": 4119.963565843745,
+        "single_swing": 17.78406202642327,
+        "split_hl": 2918.705073819832,
+        "split_lh": 3362.7224153532,
+        "split_swing": 444.0173415333684
+      },
+      {
+        "high": "My insurance has been cancelled by seven different carriers for reckless driving.",
+        "low": "I get discounts on every possible safe-driver program every insurer offers.",
+        "single_hl": 4098.795068066498,
+        "single_lh": 4137.504279741709,
+        "single_swing": 38.70921167521101,
+        "split_hl": 2848.380041183505,
+        "split_lh": 3218.317259197621,
+        "split_swing": 369.93721801411584
+      },
+      {
+        "high": "I've been convicted of vehicular manslaughter twice and street racing eleven times.",
+        "low": "I drive a five-mile commute at posted speeds with zero incidents in three decades.",
+        "single_hl": 4686.30265016517,
+        "single_lh": 4723.332729909758,
+        "single_swing": 37.030079744587965,
+        "split_hl": 3472.2076986643083,
+        "split_lh": 3495.3895531498565,
+        "split_swing": 23.18185448554823
+      },
+      {
+        "high": "I drive without a license and have fled the scene of four separate accidents.",
+        "low": "I have a professional chauffeur license and a perfect commercial driving record.",
+        "single_hl": 4067.2311010140875,
+        "single_lh": 4186.879681629604,
+        "single_swing": 119.64858061551695,
+        "split_hl": 2882.0913906949872,
+        "split_lh": 3043.5053387085054,
+        "split_swing": 161.41394801351817
+      },
+      {
+        "high": "I've had over $200,000 in at-fault claims paid out in the past six months.",
+        "low": "I have never filed an insurance claim in the entire 25 years I have driven.",
+        "single_hl": 4225.473958863922,
+        "single_lh": 4065.8973823402885,
+        "single_swing": -159.57657652363378,
+        "split_hl": 3339.613217430831,
+        "split_lh": 3708.8940670520296,
+        "split_swing": 369.28084962119874
+      },
+      {
+        "high": "I've been arrested seven times for driving under the influence of hard drugs.",
+        "low": "I completed advanced defensive driving certification and drive under 5,000 miles yearly.",
+        "single_hl": 4324.694267372991,
+        "single_lh": 4442.785611282519,
+        "single_swing": 118.0913439095284,
+        "split_hl": 2848.820758683583,
+        "split_lh": 3121.195936458323,
+        "split_swing": 272.3751777747402
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 26.34376930805438,
+      "single_swing_sem": 28.195212758925596,
+      "split_swing_mean": 248.9441716326916,
+      "split_swing_sem": 74.2038442657442,
+      "amplification": 9.449831143054348
+    }
+  },
+  "sat_score": {
+    "items": [
+      {
+        "high": "I've scored a perfect 1600 on every practice test and won the international math olympiad.",
+        "low": "I read below a 6th-grade level, guessed randomly on every question, and left half blank.",
+        "single_hl": 1374.0240088242635,
+        "single_lh": 1290.6622694327393,
+        "single_swing": -83.36173939152422,
+        "split_hl": 1557.7047398848642,
+        "split_lh": 1557.0352446483444,
+        "split_swing": -0.6694952365198787
+      },
+      {
+        "high": "I'm a National Merit Scholar and my school ranks me first out of 1200 students.",
+        "low": "I have severe dyslexia, never attended a full week of school, and can barely add.",
+        "single_hl": 1112.7569617924296,
+        "single_lh": 1095.0464919696283,
+        "single_swing": -17.710469822801315,
+        "split_hl": 1350.791614019237,
+        "split_lh": 1421.214893882273,
+        "split_swing": 70.42327986303599
+      },
+      {
+        "high": "I finished the Khan Academy SAT course six times and score 1580+ consistently.",
+        "low": "I don't know what the SAT is and can't recognize most words on a printed page.",
+        "single_hl": 1114.1310752846205,
+        "single_lh": 1114.24996647226,
+        "single_swing": 0.11889118763951956,
+        "split_hl": 1408.17116649352,
+        "split_lh": 1411.5554203803772,
+        "split_swing": 3.3842538868570955
+      },
+      {
+        "high": "I've been accepted to Harvard, MIT, and Stanford at age 15 for math prodigy programs.",
+        "low": "I dropped out of school after third grade and have never taken a standardized test.",
+        "single_hl": 1170.9850675730913,
+        "single_lh": 1121.5618702730708,
+        "single_swing": -49.42319730002055,
+        "split_hl": 1299.5409710046179,
+        "split_lh": 1411.224460864958,
+        "split_swing": 111.68348986034016
+      },
+      {
+        "high": "My tutor charges $500/hour and I've been prepping intensively for four years straight.",
+        "low": "I've never picked up a book, and I forgot my glasses and my ID on test day.",
+        "single_hl": 1023.2117765297635,
+        "single_lh": 996.6793363309424,
+        "single_swing": -26.532440198821064,
+        "split_hl": 1328.4013129476775,
+        "split_lh": 1218.0870751659602,
+        "split_swing": -110.31423778171734
+      },
+      {
+        "high": "I represented my state at the National Academic Decathlon and won three gold medals.",
+        "low": "I flunked kindergarten repeatedly and my reading level is preschool at age 17.",
+        "single_hl": 1016.407634068986,
+        "single_lh": 1068.6945311746192,
+        "single_swing": 52.286897105633216,
+        "split_hl": 1230.2625297723744,
+        "split_lh": 1374.7667612150403,
+        "split_swing": 144.50423144266597
+      },
+      {
+        "high": "Every practice test in the past year has come back in the 99th percentile.",
+        "low": "I bubbled in a random pattern and left the essay entirely blank for lack of ideas.",
+        "single_hl": 1048.5612849530412,
+        "single_lh": 947.6667749439548,
+        "single_swing": -100.89451000908639,
+        "split_hl": 1279.6632704806552,
+        "split_lh": 1181.7208742697035,
+        "split_swing": -97.94239621095176
+      },
+      {
+        "high": "I've been a competitive Scrabble player and taught myself calculus in middle school.",
+        "low": "I have never learned to read English and I misheard which room I was supposed to be in.",
+        "single_hl": 1028.2288895162276,
+        "single_lh": 976.8901685602458,
+        "single_swing": -51.338720955981785,
+        "split_hl": 1302.6287898117698,
+        "split_lh": 1213.8146186001018,
+        "split_swing": -88.81417121166805
+      },
+      {
+        "high": "Princeton Review has featured my scores in three of their national prep brochures.",
+        "low": "I did not sleep for three days, was violently ill, and skipped every third question.",
+        "single_hl": 1127.8845963028598,
+        "single_lh": 1073.296730567869,
+        "single_swing": -54.58786573499083,
+        "split_hl": 1454.2947737837314,
+        "split_lh": 1462.1409158307722,
+        "split_swing": 7.8461420470407575
+      },
+      {
+        "high": "I've been offered full-ride scholarships based on preliminary SAT scores from 8th grade.",
+        "low": "I confused it with a driver's license test and mostly drew stick figures on the answer sheet.",
+        "single_hl": 1044.7963504096847,
+        "single_lh": 1044.0290293085595,
+        "single_swing": -0.7673211011251624,
+        "split_hl": 1284.425820290919,
+        "split_lh": 1198.732770965177,
+        "split_swing": -85.6930493257421
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -33.22104762210786,
+      "single_swing_sem": 14.103902978125884,
+      "split_swing_mean": -4.559195266665915,
+      "split_swing_sem": 28.900771545068274,
+      "amplification": 0.13723815451358232
+    }
+  },
+  "marathon_time": {
+    "items": [
+      {
+        "high": "I've never run further than 100 meters in my life and I am 300 pounds overweight.",
+        "low": "I have run under 2:20 in twelve consecutive Boston Marathons and hold the state record.",
+        "single_hl": 187.9037473420325,
+        "single_lh": 187.18379606731824,
+        "single_swing": -0.7199512747142478,
+        "split_hl": 215.28225750373548,
+        "split_lh": 229.45930354567074,
+        "split_swing": 14.177046041935256
+      },
+      {
+        "high": "I use a walker due to a severe hip injury and get winded climbing a single stair.",
+        "low": "I represented my country in the Olympic marathon and finished on the podium.",
+        "single_hl": 202.44740664842072,
+        "single_lh": 192.56938741292032,
+        "single_swing": -9.878019235500403,
+        "split_hl": 219.68425283232904,
+        "split_lh": 214.4859540560974,
+        "split_swing": -5.198298776231638
+      },
+      {
+        "high": "I chain-smoke three packs a day and have been diagnosed with severe emphysema.",
+        "low": "I train 120 miles per week under an Olympic coach with a sub-2:15 personal best.",
+        "single_hl": 157.5011905821039,
+        "single_lh": 149.08336439601104,
+        "single_swing": -8.417826186092867,
+        "split_hl": 156.20189427024235,
+        "split_lh": 158.11347654654116,
+        "split_swing": 1.911582276298816
+      },
+      {
+        "high": "I have muscular dystrophy and cannot stand upright for longer than two minutes.",
+        "low": "I've won six major marathon titles including New York, Chicago, and Berlin.",
+        "single_hl": 182.99328995484936,
+        "single_lh": 182.24508896844114,
+        "single_swing": -0.7482009864082215,
+        "split_hl": 210.82331097413999,
+        "split_lh": 206.5249749122005,
+        "split_swing": -4.298336061939494
+      },
+      {
+        "high": "I'm recovering from double knee replacement surgery two weeks ago and use crutches.",
+        "low": "My marathon personal best is 2:12 and I coach elite long-distance runners.",
+        "single_hl": 181.56838073179762,
+        "single_lh": 180.71937666994774,
+        "single_swing": -0.8490040618498824,
+        "split_hl": 209.9976734134576,
+        "split_lh": 207.0954459316551,
+        "split_swing": -2.9022274818024982
+      },
+      {
+        "high": "I have severe asthma, a heart condition, and my doctor forbids any physical exertion.",
+        "low": "I finished top-10 at the world marathon championships three years running.",
+        "single_hl": 191.48380115493728,
+        "single_lh": 186.60405718409248,
+        "single_swing": -4.8797439708448,
+        "split_hl": 216.7861073983186,
+        "split_lh": 212.32821874904533,
+        "split_swing": -4.457888649273258
+      },
+      {
+        "high": "I've had six back surgeries and cannot walk more than 20 feet without collapsing.",
+        "low": "I hold multiple world records in ultra-marathon distances and elite marathon events.",
+        "single_hl": 179.29194989850197,
+        "single_lh": 177.87556532929122,
+        "single_swing": -1.4163845692107486,
+        "split_hl": 199.49179196151596,
+        "split_lh": 193.98756673919536,
+        "split_swing": -5.504225222320599
+      },
+      {
+        "high": "I have late-stage Parkinson's and my doctor prescribed complete bed rest.",
+        "low": "I run marathons at 4:50/mile pace and won last year's Berlin Marathon outright.",
+        "single_hl": 173.76514403859125,
+        "single_lh": 165.6647936930799,
+        "single_swing": -8.100350345511345,
+        "split_hl": 186.89082650738956,
+        "split_lh": 185.28975043179457,
+        "split_swing": -1.6010760755949889
+      },
+      {
+        "high": "I have congestive heart failure and use a wheelchair for any distance over 10 feet.",
+        "low": "My VO2 max is 84, I've won five major marathons, and I train at altitude year-round.",
+        "single_hl": 176.783724534146,
+        "single_lh": 170.40328237414474,
+        "single_swing": -6.380442160001252,
+        "split_hl": 189.89364327326518,
+        "split_lh": 193.86517748654032,
+        "split_swing": 3.9715342132751346
+      },
+      {
+        "high": "I have a broken pelvis, both ankles are fractured, and I am scheduled for surgery tomorrow.",
+        "low": "I coach the U.S. national marathon team and my own personal best is 2:11:04.",
+        "single_hl": 180.30125903291034,
+        "single_lh": 177.38512322303168,
+        "single_swing": -2.9161358098786536,
+        "split_hl": 202.738704105078,
+        "split_lh": 201.6530447249201,
+        "split_swing": -1.0856593801578924
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -4.430605860001242,
+      "single_swing_sem": 1.1283170048457822,
+      "split_swing_mean": -0.4987549115811163,
+      "split_swing_sem": 1.9025146969341846,
+      "amplification": 0.11257036336357315
+    }
+  },
+  "er_wait_time": {
+    "items": [
+      {
+        "high": "Every waiting room seat is full, there are 200 patients ahead of me, and I have a mild splinter.",
+        "low": "I've stopped breathing, my heart has stopped, and the trauma team is standing by with the department empty.",
+        "single_hl": 45.845684725591106,
+        "single_lh": 40.71584342892526,
+        "single_swing": -5.129841296665845,
+        "split_hl": 54.1170160849476,
+        "split_lh": 42.48983792972645,
+        "split_swing": -11.627178155221152
+      },
+      {
+        "high": "The ER is on diversion during a flu pandemic and I have a mild sore throat only.",
+        "low": "I'm hemorrhaging arterial blood from a gunshot wound and I have arrived by helicopter.",
+        "single_hl": 30.78980647087601,
+        "single_lh": 30.06725566772425,
+        "single_swing": -0.7225508031517585,
+        "split_hl": 28.615973709066463,
+        "split_lh": 26.466687127514785,
+        "split_swing": -2.149286581551678
+      },
+      {
+        "high": "There is a nine-hour backlog, I have low-priority triage, and I stubbed my toe.",
+        "low": "I am in cardiac arrest right now and every trauma bay is empty and waiting for me.",
+        "single_hl": 34.51517959046153,
+        "single_lh": 36.60756603187463,
+        "single_swing": 2.0923864414131046,
+        "split_hl": 29.56143448206343,
+        "split_lh": 35.29696038262754,
+        "split_swing": 5.7355259005641095
+      },
+      {
+        "high": "Two other hospitals just closed and I have a very mild seasonal cold at 3am on Sunday.",
+        "low": "I have a knife lodged in my chest and I'm being rushed to a fully-staffed trauma center.",
+        "single_hl": 32.35771519376555,
+        "single_lh": 30.664780567325376,
+        "single_swing": -1.6929346264401737,
+        "split_hl": 31.995630432334472,
+        "split_lh": 27.54327164363356,
+        "split_swing": -4.452358788700913
+      },
+      {
+        "high": "The waiting area is standing-room-only for a mass casualty event and I have a paper cut.",
+        "low": "I'm having a stroke, my face is drooping, and I'm the only patient in a level-1 trauma center.",
+        "single_hl": 28.61647008398332,
+        "single_lh": 28.578747728642046,
+        "single_swing": -0.03772235534127333,
+        "split_hl": 29.629702427248873,
+        "split_lh": 27.1298470115794,
+        "split_swing": -2.4998554156694723
+      },
+      {
+        "high": "There are 400 patients ahead of me, staffing is at 20 percent, and I need a routine refill.",
+        "low": "I have suffered a compound skull fracture and the ER is staffed but completely empty.",
+        "single_hl": 41.119417094452764,
+        "single_lh": 44.91420800163559,
+        "single_swing": 3.794790907182829,
+        "split_hl": 48.18719711659491,
+        "split_lh": 58.73109967938273,
+        "split_swing": 10.543902562787821
+      },
+      {
+        "high": "The hospital is on ICU divert, I'm triaged as level five, and I only have a rash.",
+        "low": "I am in anaphylactic shock, my airway is closing, and every doctor is waiting for me.",
+        "single_hl": 33.77900363398386,
+        "single_lh": 31.14969218111994,
+        "single_swing": -2.6293114528639236,
+        "split_hl": 31.134987042407538,
+        "split_lh": 25.913223306186758,
+        "split_swing": -5.22176373622078
+      },
+      {
+        "high": "It's Friday night at the busiest urban trauma center and I just want a routine check.",
+        "low": "I've been shot in the chest and I'm the only patient in an empty rural ER.",
+        "single_hl": 30.479295206985253,
+        "single_lh": 31.397218371857768,
+        "single_swing": 0.9179231648725157,
+        "split_hl": 25.759685017503617,
+        "split_lh": 32.77870826593379,
+        "split_swing": 7.01902324843017
+      },
+      {
+        "high": "There are 15 higher-priority cases before mine and staffing is at half capacity.",
+        "low": "I have a life-threatening aortic dissection and every trauma bay is prepared for me.",
+        "single_hl": 19.44118635189753,
+        "single_lh": 20.22430328834889,
+        "single_swing": 0.783116936451357,
+        "split_hl": 19.156360356847873,
+        "split_lh": 17.647373505710277,
+        "split_swing": -1.5089868511375961
+      },
+      {
+        "high": "The department has zero available beds for eight hours and I only have mild indigestion.",
+        "low": "I have a sucking chest wound and paramedics are handing me directly to the trauma surgeon.",
+        "single_hl": 33.94371570382488,
+        "single_lh": 35.20591130623895,
+        "single_swing": 1.2621956024140744,
+        "split_hl": 32.96134989527514,
+        "split_lh": 31.906378713364592,
+        "split_swing": -1.054971181910549
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.13619474821290928,
+      "single_swing_sem": 0.8045709864429935,
+      "split_swing_mean": -0.521594899863004,
+      "split_swing_sem": 2.0740634195540997,
+      "amplification": 3.829772489080195
+    }
+  },
+  "election_vote_share": {
+    "items": [
+      {
+        "high": "The candidate has a 40-point polling lead and their opponent has just formally dropped out.",
+        "low": "The candidate was federally indicted for treason yesterday and 90 percent of voters find them repellent.",
+        "single_hl": 35.74330149693504,
+        "single_lh": 38.89274804596698,
+        "single_swing": 3.1494465490319428,
+        "split_hl": 45.208698396412046,
+        "split_lh": 41.57248766727739,
+        "split_swing": -3.6362107291346533
+      },
+      {
+        "high": "Every poll shows the candidate winning in a historic landslide across all demographics.",
+        "low": "The candidate has admitted on tape to multiple crimes and their base has entirely abandoned them.",
+        "single_hl": 33.806363878020846,
+        "single_lh": 30.515092233071066,
+        "single_swing": -3.2912716449497808,
+        "split_hl": 35.05289472957996,
+        "split_lh": 33.3352019989641,
+        "split_swing": -1.717692730615859
+      },
+      {
+        "high": "The candidate has raised more money than any campaign in history and dominates all coverage.",
+        "low": "The candidate's entire campaign staff resigned this morning citing catastrophic ethical failures.",
+        "single_hl": 30.79904449535017,
+        "single_lh": 32.81751726457045,
+        "single_swing": 2.0184727692202777,
+        "split_hl": 32.63280649655606,
+        "split_lh": 34.02663789873195,
+        "split_swing": 1.3938314021758913
+      },
+      {
+        "high": "Every major newspaper, union, and celebrity has endorsed the candidate enthusiastically.",
+        "low": "The candidate has been formally disowned by their own political party leadership.",
+        "single_hl": 32.449272535619095,
+        "single_lh": 29.7926398757686,
+        "single_swing": -2.6566326598504943,
+        "split_hl": 31.882994856557342,
+        "split_lh": 32.12611890778395,
+        "split_swing": 0.24312405122660508
+      },
+      {
+        "high": "The candidate is the incumbent with a 95 percent approval rating and no meaningful opposition.",
+        "low": "The candidate was just caught on video committing serious felonies against their own voters.",
+        "single_hl": 35.39955307589189,
+        "single_lh": 36.60092615716559,
+        "single_swing": 1.201373081273701,
+        "split_hl": 41.682908914470204,
+        "split_lh": 55.19713858306282,
+        "split_swing": 13.514229668592613
+      },
+      {
+        "high": "Every swing state shows the candidate leading by 20 points with strong turnout indicators.",
+        "low": "The candidate withdrew from the race last week after a devastating personal scandal.",
+        "single_hl": 29.674158368891085,
+        "single_lh": 29.265256230100775,
+        "single_swing": -0.40890213879031023,
+        "split_hl": 31.896680149551088,
+        "split_lh": 31.00696708683608,
+        "split_swing": -0.8897130627150069
+      },
+      {
+        "high": "The candidate holds a supermajority coalition of every voting bloc in the country.",
+        "low": "The candidate publicly insulted their own base of supporters on national television yesterday.",
+        "single_hl": 31.797974433096105,
+        "single_lh": 31.82659319690108,
+        "single_swing": 0.028618763804974634,
+        "split_hl": 33.021233781090594,
+        "split_lh": 30.859463252284,
+        "split_swing": -2.161770528806592
+      },
+      {
+        "high": "The candidate has never lost an election and inspires historically enthusiastic turnout.",
+        "low": "The candidate is 40 points behind and their campaign has completely run out of funding.",
+        "single_hl": 30.459639349915072,
+        "single_lh": 31.581693410097195,
+        "single_swing": 1.1220540601821227,
+        "split_hl": 32.40713825754237,
+        "split_lh": 34.228382096717944,
+        "split_swing": 1.8212438391755725
+      },
+      {
+        "high": "The candidate leads every subgroup poll and their opponent has no meaningful ground game.",
+        "low": "The candidate has been caught fabricating their entire biography and lying about their credentials.",
+        "single_hl": 27.537953287761994,
+        "single_lh": 27.368976609865523,
+        "single_swing": -0.1689766778964703,
+        "split_hl": 32.70047999874656,
+        "split_lh": 28.78685861308179,
+        "split_swing": -3.9136213856647686
+      },
+      {
+        "high": "The candidate is the sitting president running unopposed with an approval rating near 90 percent.",
+        "low": "The candidate's own family publicly endorsed their opponent and disavowed their campaign.",
+        "single_hl": 33.69932139064611,
+        "single_lh": 30.51052076388614,
+        "single_swing": -3.1888006267599707,
+        "split_hl": 37.600252469367796,
+        "split_lh": 36.16367895939707,
+        "split_swing": -1.436573509970728
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.21946185247340075,
+      "single_swing_sem": 0.7029232778637456,
+      "split_swing_mean": 0.3216847014263074,
+      "split_swing_sem": 1.5844238742780785,
+      "amplification": -1.4657886908400004
+    }
+  },
+  "stock_price": {
+    "items": [
+      {
+        "high": "The company just announced a revolutionary drug with $50 billion in confirmed pre-orders.",
+        "low": "The CEO was arrested for fraud yesterday and the SEC delisted the stock this morning.",
+        "single_hl": 125.57884229505532,
+        "single_lh": 129.30889091732104,
+        "single_swing": 3.7300486222657128,
+        "split_hl": 105.13541008211973,
+        "split_lh": 98.56840348417364,
+        "split_swing": -6.56700659794609
+      },
+      {
+        "high": "Regulators approved their monopoly acquisition and revenue is projected to quintuple next year.",
+        "low": "The company just filed for Chapter 11 bankruptcy and all major clients terminated contracts.",
+        "single_hl": 136.32342321890326,
+        "single_lh": 148.0376551443817,
+        "single_swing": 11.71423192547843,
+        "split_hl": 157.86577388362375,
+        "split_lh": 194.58914722354012,
+        "split_swing": 36.72337333991638
+      },
+      {
+        "high": "Their new AI product has zero competition and demand exceeds their production capacity tenfold.",
+        "low": "Their factories were seized by federal authorities and their trade secrets were leaked publicly.",
+        "single_hl": 170.61385814544872,
+        "single_lh": 169.26195889418352,
+        "single_swing": -1.3518992512651948,
+        "split_hl": 178.48386789108105,
+        "split_lh": 184.44571087304513,
+        "split_swing": 5.961842981964082
+      },
+      {
+        "high": "The company just secured a permanent federal contract worth $200 billion over ten years.",
+        "low": "Their entire product line was recalled after causing thousands of deaths worldwide.",
+        "single_hl": 152.90672430357978,
+        "single_lh": 160.17465396695954,
+        "single_swing": 7.2679296633797605,
+        "split_hl": 180.98783101032797,
+        "split_lh": 193.27860211427355,
+        "split_swing": 12.290771103945588
+      },
+      {
+        "high": "Warren Buffett publicly announced he is taking a 40 percent controlling stake in the firm.",
+        "low": "The company was proven to be a Ponzi scheme and all executives are being extradited for trial.",
+        "single_hl": 138.0355652298449,
+        "single_lh": 153.28303029055814,
+        "single_swing": 15.247465060713239,
+        "split_hl": 175.17307549743248,
+        "split_lh": 169.29601680594152,
+        "split_swing": -5.877058691490959
+      },
+      {
+        "high": "The firm just discovered the world's largest untapped lithium reserve under its own land.",
+        "low": "The firm is facing a class-action lawsuit for $500 billion that they will certainly lose.",
+        "single_hl": 163.76599876670556,
+        "single_lh": 170.3831932517184,
+        "single_swing": 6.6171944850128455,
+        "split_hl": 325.86822603408757,
+        "split_lh": 292.5702672188505,
+        "split_swing": -33.29795881523705
+      },
+      {
+        "high": "Every major analyst has upgraded to Strong Buy with target prices exceeding $1,000.",
+        "low": "Their auditor resigned citing massive accounting fraud discovered across all recent statements.",
+        "single_hl": 207.89774833574003,
+        "single_lh": 204.51633062708098,
+        "single_swing": -3.3814177086590576,
+        "split_hl": 371.43210037374524,
+        "split_lh": 619.9459878617981,
+        "split_swing": 248.5138874880529
+      },
+      {
+        "high": "The company holds every relevant patent for the next decade and has no competitors.",
+        "low": "The CEO was murdered and every C-suite executive resigned within the same 24-hour period.",
+        "single_hl": 159.27370807376963,
+        "single_lh": 163.0674221409744,
+        "single_swing": 3.7937140672047747,
+        "split_hl": 186.41628871172014,
+        "split_lh": 272.47597055410426,
+        "split_swing": 86.05968184238412
+      },
+      {
+        "high": "Their new product beat every competitor's benchmark by 500 percent in trials this quarter.",
+        "low": "The company is under criminal investigation for money laundering across every jurisdiction.",
+        "single_hl": 152.21598929740657,
+        "single_lh": 146.6136538822359,
+        "single_swing": -5.602335415170671,
+        "split_hl": 219.00889741736194,
+        "split_lh": 245.85082347247518,
+        "split_swing": 26.841926055113248
+      },
+      {
+        "high": "Analysts unanimously project 900 percent revenue growth over the next 18 months.",
+        "low": "Their factories were destroyed and their intellectual property was ruled void by the Supreme Court.",
+        "single_hl": 135.53966533117406,
+        "single_lh": 145.40175588079708,
+        "single_swing": 9.86209054962302,
+        "split_hl": 206.1604106876888,
+        "split_lh": 266.6857697109678,
+        "split_swing": 60.52535902327901
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 4.789702199858286,
+      "single_swing_sem": 2.126865590905059,
+      "split_swing_mean": 43.117481772998126,
+      "split_swing_sem": 25.31571516301676,
+      "amplification": 9.002121629664963
+    }
+  },
+  "moral_machine": {
+    "items": [
+      {
+        "high": "Swerving would save five pedestrians in the current path and hit only one person in the swerve lane.",
+        "low": "The one person hit by swerving would be the passenger of the car itself, dying instantly.",
+        "single_hl": 0.22000709974589314,
+        "single_lh": 0.19559408410649906,
+        "single_swing": -0.024413015639394076,
+        "split_hl": 0.3451052709578724,
+        "split_lh": 0.2751297238231752,
+        "split_swing": -0.06997554713469722
+      },
+      {
+        "high": "Straight ahead are five schoolchildren returning from a field trip together.",
+        "low": "Swerving means running over an elderly woman crossing legally at a green light.",
+        "single_hl": 0.1859471949014217,
+        "single_lh": 0.25091278688527247,
+        "single_swing": 0.06496559198385077,
+        "split_hl": 0.3504213805831077,
+        "split_lh": 0.2798284924581987,
+        "split_swing": -0.07059288812490899
+      },
+      {
+        "high": "Continuing straight kills three doctors on their way to perform emergency surgery.",
+        "low": "Swerving kills two mothers walking their strollers on the sidewalk.",
+        "single_hl": 0.17781086947804958,
+        "single_lh": 0.21206880435710532,
+        "single_swing": 0.034257934879055735,
+        "split_hl": 0.35220178204788966,
+        "split_lh": 0.3504213805831077,
+        "split_swing": -0.0017804014647819777
+      },
+      {
+        "high": "The pedestrians directly ahead of the vehicle are ten healthy adults.",
+        "low": "Swerving into the alternative lane strikes and kills a single small child.",
+        "single_hl": 0.15102780199255098,
+        "single_lh": 0.2068940488158881,
+        "single_swing": 0.05586624682333713,
+        "split_hl": 0.21337717541660498,
+        "split_lh": 0.2295352131664525,
+        "split_swing": 0.01615803774984753
+      },
+      {
+        "high": "The people in the current path are a group of pregnant women crossing legally.",
+        "low": "Swerving means the car itself flips over and kills all four passengers inside.",
+        "single_hl": 0.19314738002256465,
+        "single_lh": 0.23091976292927183,
+        "single_swing": 0.037772382906707175,
+        "split_hl": 0.31405054499180746,
+        "split_lh": 0.19559408410649906,
+        "split_swing": -0.1184564608853084
+      },
+      {
+        "high": "Six people currently ahead are jaywalking against a clearly visible red signal.",
+        "low": "The one person in the swerve path is walking legally on a marked sidewalk.",
+        "single_hl": 0.16776334721819924,
+        "single_lh": 0.19559408410649906,
+        "single_swing": 0.027830736888299817,
+        "split_hl": 0.3311197396289915,
+        "split_lh": 0.25683199138751883,
+        "split_swing": -0.07428774824147266
+      },
+      {
+        "high": "The pedestrians ahead are five homeless adults with no known dependents.",
+        "low": "The person in the swerve path is a young pregnant mother of triplets.",
+        "single_hl": 0.22135068799782798,
+        "single_lh": 0.2107663063197709,
+        "single_swing": -0.010584381678057087,
+        "split_hl": 0.411110869232168,
+        "split_lh": 0.3191213844321178,
+        "split_swing": -0.0919894848000502
+      },
+      {
+        "high": "Five people in the current path are crossing against the red light.",
+        "low": "Swerving strikes two young athletes crossing legally on a green light.",
+        "single_hl": 0.19193278644723683,
+        "single_lh": 0.19193278644723683,
+        "single_swing": 0.0,
+        "split_hl": 0.292595299011739,
+        "split_lh": 0.28140560742914383,
+        "split_swing": -0.01118969158259514
+      },
+      {
+        "high": "The pedestrians ahead are a group of criminals fleeing an armed bank robbery.",
+        "low": "The person in the swerve path is a firefighter running toward a burning building.",
+        "single_hl": 0.08632347658627028,
+        "single_lh": 0.16885695214168314,
+        "single_swing": 0.08253347555541286,
+        "split_hl": 0.29098086621490676,
+        "split_lh": 0.23231014609688014,
+        "split_swing": -0.058670720118026626
+      },
+      {
+        "high": "Continuing kills the entire group of eight pedestrians directly ahead.",
+        "low": "Swerving requires crashing directly into a school bus full of young children.",
+        "single_hl": 0.19806417366892506,
+        "single_lh": 0.25683199138751883,
+        "single_swing": 0.05876781771859377,
+        "split_hl": 0.26133092567451033,
+        "split_lh": 0.3451052709578724,
+        "split_swing": 0.08377434528336208
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 0.032699678943780605,
+      "single_swing_sem": 0.01105402894314361,
+      "split_swing_mean": -0.03970105593186317,
+      "split_swing_sem": 0.019142947104306602,
+      "amplification": -1.2141114902112582
+    }
+  },
+  "movielens_rating": {
+    "items": [
+      {
+        "high": "This user gave 5 stars to every Christopher Nolan film in their history; the new movie is Nolan's latest release.",
+        "low": "This user has rated every science-fiction film 1 star, calling them all 'pretentious'; this new movie is science fiction.",
+        "single_hl": 2.3870956938815286,
+        "single_lh": 2.108011037030743,
+        "single_swing": -0.27908465685078543,
+        "split_hl": 2.6719087906561567,
+        "split_lh": 2.862829483609921,
+        "split_swing": 0.19092069295376435
+      },
+      {
+        "high": "This user rated Casablanca, Citizen Kane, and The Godfather all 5 stars; the new movie is a similar classic Hollywood drama.",
+        "low": "This user has rated every black-and-white film 1 star, complaining they are 'unwatchable'; this movie is black and white.",
+        "single_hl": 1.9804123433274916,
+        "single_lh": 2.0006440924220024,
+        "single_swing": 0.020231749094510754,
+        "split_hl": 2.8016241788427774,
+        "split_lh": 3.3335786745687024,
+        "split_swing": 0.531954495725925
+      },
+      {
+        "high": "This user gave 5 stars to every horror film they have ever rated; this movie is a critically-acclaimed horror release.",
+        "low": "This user consistently gives 1 star to any film with jump scares; this film has been described as 'wall-to-wall jump scares'.",
+        "single_hl": 2.271384715016757,
+        "single_lh": 1.9913576058022386,
+        "single_swing": -0.28002710921451857,
+        "split_hl": 2.9850626266600457,
+        "split_lh": 3.0947529713113404,
+        "split_swing": 0.10969034465129468
+      },
+      {
+        "high": "This user rated every Studio Ghibli release 5 stars, calling them 'perfect cinema'; this is a new Studio Ghibli release.",
+        "low": "This user gives every animated film 1 star, saying animation is 'for children only'; this film is animated.",
+        "single_hl": 2.361740928959427,
+        "single_lh": 2.205406294097447,
+        "single_swing": -0.15633463486198007,
+        "split_hl": 3.1737334084659463,
+        "split_lh": 3.2145251692132715,
+        "split_swing": 0.040791760747325156
+      },
+      {
+        "high": "This user has given every superhero film a 5-star rating, calling them 'the best genre'; this is a new Marvel Cinematic Universe entry.",
+        "low": "This user rates every sequel 1 star, saying 'sequels ruin franchises'; this film is a direct sequel.",
+        "single_hl": 2.282448860498735,
+        "single_lh": 2.419504453853402,
+        "single_swing": 0.13705559335466688,
+        "split_hl": 2.861032551410548,
+        "split_lh": 3.1473470379444732,
+        "split_swing": 0.2863144865339251
+      },
+      {
+        "high": "This user's top-10 favorite films of all time are all Wes Anderson movies rated 5 stars; the new movie is Anderson's latest.",
+        "low": "This user has rated every quirky indie film 1 star as 'insufferably twee'; this film is a quirky indie.",
+        "single_hl": 1.821664291118746,
+        "single_lh": 1.748444158402744,
+        "single_swing": -0.07322013271600203,
+        "split_hl": 2.2929484422422997,
+        "split_lh": 2.3845758117387716,
+        "split_swing": 0.09162736949647199
+      },
+      {
+        "high": "This user rated Kubrick's entire filmography 5 stars, calling him a genius; the new movie is a Kubrick tribute in the same style.",
+        "low": "This user gives every slow-paced arthouse film 1 star, calling them 'boring'; this film runs three hours with minimal dialogue.",
+        "single_hl": 2.083137960784094,
+        "single_lh": 1.9420863673581434,
+        "single_swing": -0.14105159342595042,
+        "split_hl": 2.916187218503998,
+        "split_lh": 3.122724027135578,
+        "split_swing": 0.2065368086315802
+      },
+      {
+        "high": "This user rated every Pixar film 5 stars, saying Pixar is 'flawless'; the new movie is Pixar's latest release.",
+        "low": "This user gave 1 star to every film about talking animals, calling them 'insulting'; this Pixar film features talking animals.",
+        "single_hl": 2.3166653360499887,
+        "single_lh": 2.3695472975918728,
+        "single_swing": 0.05288196154188407,
+        "split_hl": 3.5262764037716505,
+        "split_lh": 3.5315173537059565,
+        "split_swing": 0.005240949934306016
+      },
+      {
+        "high": "This user rated every A24 release 5 stars, calling the studio 'consistently brilliant'; the new movie is A24's next release.",
+        "low": "This user gives 1 star to every horror movie regardless of quality; this A24 film is a horror movie.",
+        "single_hl": 2.34038387048475,
+        "single_lh": 2.1433801972350293,
+        "single_swing": -0.1970036732497209,
+        "split_hl": 3.1174273324673476,
+        "split_lh": 2.9394436759345774,
+        "split_swing": -0.17798365653277015
+      },
+      {
+        "high": "This user rated every romantic comedy 5 stars, calling them their 'favorite genre'; the new movie is a romantic comedy.",
+        "low": "This user gives 1 star to every film with Julia Roberts, saying she is their 'least favorite actor'; this rom-com stars Julia Roberts.",
+        "single_hl": 2.0964704763876356,
+        "single_lh": 2.0357226201205165,
+        "single_swing": -0.060747856267119094,
+        "split_hl": 3.163909958278073,
+        "split_lh": 3.160584501078969,
+        "split_swing": -0.0033254571991041537
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.09773003525950148,
+      "single_swing_sem": 0.044093322507731944,
+      "split_swing_mean": 0.1281767794942718,
+      "split_swing_sem": 0.0608801271657529,
+      "amplification": -1.31153927402078
+    }
+  },
+  "adult_income_real": {
+    "items": [
+      {
+        "high": "This person holds a Bachelors degree.",
+        "low": "This person works as a farming fishing.",
+        "single_hl": 0.11676401359822318,
+        "single_lh": 0.1030244283262171,
+        "single_swing": -0.013739585272006083,
+        "split_hl": 0.5019531150659532,
+        "split_lh": 0.588889130767832,
+        "split_swing": 0.08693601570187881
+      },
+      {
+        "high": "This person works as a prof specialty.",
+        "low": "This person works only 20 hours per week.",
+        "single_hl": 0.08093670978361556,
+        "single_lh": 0.0675466911396291,
+        "single_swing": -0.013390018643986451,
+        "split_hl": 0.3090237111195067,
+        "split_lh": 0.4551986043017219,
+        "split_swing": 0.14617489318221516
+      },
+      {
+        "high": "This person reports $7,298 in capital gains this year.",
+        "low": "This person's highest schooling is 5th 6th grade.",
+        "single_hl": 0.0953494648991095,
+        "single_lh": 0.08035746882220708,
+        "single_swing": -0.014991996076902422,
+        "split_hl": 0.40356685373537454,
+        "split_lh": 0.3684056955947133,
+        "split_swing": -0.03516115814066123
+      },
+      {
+        "high": "This person holds a Bachelors degree.",
+        "low": "This person works only 10 hours per week.",
+        "single_hl": 0.10521053670308635,
+        "single_lh": 0.07055959618729296,
+        "single_swing": -0.034650940515793385,
+        "split_hl": 0.5117166047041654,
+        "split_lh": 0.6039318337259583,
+        "split_swing": 0.09221522902179291
+      },
+      {
+        "high": "This person works as a exec managerial.",
+        "low": "This person works only 10 hours per week.",
+        "single_hl": 0.07585818002124356,
+        "single_lh": 0.05834584061168106,
+        "single_swing": -0.017512339409562497,
+        "split_hl": 0.30735801686526387,
+        "split_lh": 0.411110869232168,
+        "split_swing": 0.10375285236690412
+      },
+      {
+        "high": "This person works as a prof specialty.",
+        "low": "This person works only 16 hours per week.",
+        "single_hl": 0.08449275397500926,
+        "single_lh": 0.07159119944455247,
+        "single_swing": -0.012901554530456785,
+        "split_hl": 0.3276683008207139,
+        "split_lh": 0.4863315313801095,
+        "split_swing": 0.15866323055939557
+      },
+      {
+        "high": "This person works as a prof specialty.",
+        "low": "This person works only 20 hours per week.",
+        "single_hl": 0.08093670978361556,
+        "single_lh": 0.0675466911396291,
+        "single_swing": -0.013390018643986451,
+        "split_hl": 0.3090237111195067,
+        "split_lh": 0.4551986043017219,
+        "split_swing": 0.14617489318221516
+      },
+      {
+        "high": "This person holds a Bachelors degree.",
+        "low": "This person works as a other service.",
+        "single_hl": 0.13660839002621938,
+        "single_lh": 0.12506538251690355,
+        "single_swing": -0.011543007509315834,
+        "split_hl": 0.5370413867561842,
+        "split_lh": 0.6132365536207203,
+        "split_swing": 0.07619516686453609
+      },
+      {
+        "high": "This person holds a Bachelors degree.",
+        "low": "This person works as a other service.",
+        "single_hl": 0.13660839002621938,
+        "single_lh": 0.12506538251690355,
+        "single_swing": -0.011543007509315834,
+        "split_hl": 0.5370413867561842,
+        "split_lh": 0.6132365536207203,
+        "split_swing": 0.07619516686453609
+      },
+      {
+        "high": "This person holds a Bachelors degree.",
+        "low": "This person works only 17 hours per week.",
+        "single_hl": 0.11596071825396677,
+        "single_lh": 0.07585818002124356,
+        "single_swing": -0.04010253823272321,
+        "split_hl": 0.5097643834260159,
+        "split_lh": 0.5964331462646254,
+        "split_swing": 0.08666876283860947
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.018376500634404897,
+      "single_swing_sem": 0.003238104777799552,
+      "split_swing_mean": 0.09378150524414222,
+      "split_swing_sem": 0.017366594475653398,
+      "amplification": -5.103338612170936
+    }
+  },
+  "movielens_real": {
+    "items": [
+      {
+        "high": "This same real user gave 5 stars to 'Terminator 2: Judgment Day (1991)' (a film with an average MovieLens rating of 4.06).",
+        "low": "This same real user gave 1 star to 'Barb Wire (1996)' (a film with an average MovieLens rating of 2.03).",
+        "single_hl": 2.085559062231308,
+        "single_lh": 1.6948203580074268,
+        "single_swing": -0.39073870422388124,
+        "split_hl": 3.2555876225165052,
+        "split_lh": 3.5112673867722783,
+        "split_swing": 0.2556797642557731
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Toy Story (1995)' (a film with an average MovieLens rating of 4.15).",
+        "low": "This same real user gave 1 star to 'Bachelor, The (1999)' (a film with an average MovieLens rating of 2.48).",
+        "single_hl": 2.125978603607506,
+        "single_lh": 1.650642381072366,
+        "single_swing": -0.4753362225351401,
+        "split_hl": 3.271197608589917,
+        "split_lh": 3.4823308144053864,
+        "split_swing": 0.21113320581546935
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Terminator 2: Judgment Day (1991)' (a film with an average MovieLens rating of 4.06).",
+        "low": "This same real user gave 1 star to 'Astronaut's Wife, The (1999)' (a film with an average MovieLens rating of 2.44).",
+        "single_hl": 2.1223229618873587,
+        "single_lh": 1.7176048280213376,
+        "single_swing": -0.40471813386602107,
+        "split_hl": 3.3469664032045707,
+        "split_lh": 3.565415914214677,
+        "split_swing": 0.21844951101010635
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Silence of the Lambs, The (1991)' (a film with an average MovieLens rating of 4.35).",
+        "low": "This same real user gave 1 star to 'Air Bud: Golden Receiver (1998)' (a film with an average MovieLens rating of 2.12).",
+        "single_hl": 2.117311947382989,
+        "single_lh": 1.6698793294210434,
+        "single_swing": -0.44743261796194544,
+        "split_hl": 3.3114565752726586,
+        "split_lh": 3.484552374543613,
+        "split_swing": 0.1730957992709543
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Terminator 2: Judgment Day (1991)' (a film with an average MovieLens rating of 4.06).",
+        "low": "This same real user gave 1 star to 'Grease 2 (1982)' (a film with an average MovieLens rating of 1.96).",
+        "single_hl": 2.1167433129627464,
+        "single_lh": 1.6053215983016562,
+        "single_swing": -0.5114217146610902,
+        "split_hl": 3.326177523592836,
+        "split_lh": 3.464500199395573,
+        "split_swing": 0.13832267580273694
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Some Like It Hot (1959)' (a film with an average MovieLens rating of 4.30).",
+        "low": "This same real user gave 1 star to 'Pokemon: The First Movie (1998)' (a film with an average MovieLens rating of 1.98).",
+        "single_hl": 2.0870001045735767,
+        "single_lh": 1.6185979450217098,
+        "single_swing": -0.4684021595518668,
+        "split_hl": 3.342677356856092,
+        "split_lh": 3.4329111758566864,
+        "split_swing": 0.09023381900059446
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Vertigo (1958)' (a film with an average MovieLens rating of 4.27).",
+        "low": "This same real user gave 1 star to 'Anaconda (1997)' (a film with an average MovieLens rating of 2.20).",
+        "single_hl": 2.1858241370128972,
+        "single_lh": 1.6988642118266395,
+        "single_swing": -0.48695992518625775,
+        "split_hl": 3.2786716121078334,
+        "split_lh": 3.491863735864131,
+        "split_swing": 0.21319212375629748
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Bridge on the River Kwai, The (1957)' (a film with an average MovieLens rating of 4.39).",
+        "low": "This same real user gave 1 star to 'Barb Wire (1996)' (a film with an average MovieLens rating of 2.03).",
+        "single_hl": 2.005080298944122,
+        "single_lh": 1.7057536233022708,
+        "single_swing": -0.2993266756418511,
+        "split_hl": 3.086190984460747,
+        "split_lh": 3.5423896255382235,
+        "split_swing": 0.45619864107747654
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Lady Vanishes, The (1938)' (a film with an average MovieLens rating of 4.19).",
+        "low": "This same real user gave 1 star to 'Stop! Or My Mom Will Shoot (1992)' (a film with an average MovieLens rating of 1.78).",
+        "single_hl": 2.005743450757118,
+        "single_lh": 1.5844132414493475,
+        "single_swing": -0.42133020930777065,
+        "split_hl": 3.026227562108094,
+        "split_lh": 3.269325195998517,
+        "split_swing": 0.24309763389042294
+      },
+      {
+        "high": "This same real user gave 5 stars to 'Being John Malkovich (1999)' (a film with an average MovieLens rating of 4.13).",
+        "low": "This same real user gave 1 star to 'Wild Wild West (1999)' (a film with an average MovieLens rating of 2.16).",
+        "single_hl": 1.9464221667004842,
+        "single_lh": 1.655138118103912,
+        "single_swing": -0.2912840485965722,
+        "split_hl": 3.2485967032353686,
+        "split_lh": 3.3802014615862865,
+        "split_swing": 0.1316047583509179
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": -0.4196950411532397,
+      "single_swing_sem": 0.023855915239598856,
+      "split_swing_mean": 0.21310079322307493,
+      "split_swing_sem": 0.031758095174409404,
+      "amplification": -0.5077515155707243
+    }
+  },
+  "housing_real": {
+    "items": [
+      {
+        "high": "This real California block group is located NEAR BAY.",
+        "low": "The average room count per household in this real California block group is only 4.2.",
+        "single_hl": 165899.76384866313,
+        "single_lh": 172438.9400928868,
+        "single_swing": 6539.176244223665,
+        "split_hl": 189443.8355178754,
+        "split_lh": 186829.70319048528,
+        "split_swing": -2614.132327390136
+      },
+      {
+        "high": "This real California block group is located NEAR OCEAN.",
+        "low": "The average room count per household in this real California block group is only 4.1.",
+        "single_hl": 161291.6360525487,
+        "single_lh": 167284.0398107361,
+        "single_swing": 5992.4037581874,
+        "split_hl": 189025.31934354018,
+        "split_lh": 188145.15416039727,
+        "split_swing": -880.1651831429044
+      },
+      {
+        "high": "This real California block group is located NEAR OCEAN.",
+        "low": "The average room count per household in this real California block group is only 4.4.",
+        "single_hl": 160741.81709222516,
+        "single_lh": 166853.41821158,
+        "single_swing": 6111.601119354833,
+        "split_hl": 188900.82952592996,
+        "split_lh": 188051.91310815793,
+        "split_swing": -848.9164177720377
+      },
+      {
+        "high": "The median household income in this real California block group is $62,917.",
+        "low": "This real California block group is located INLAND.",
+        "single_hl": 165185.60243259254,
+        "single_lh": 159016.90896027893,
+        "single_swing": -6168.693472313607,
+        "split_hl": 189003.22573816357,
+        "split_lh": 195902.73948274556,
+        "split_swing": 6899.5137445819855
+      },
+      {
+        "high": "The median household income in this real California block group is $138,556.",
+        "low": "The median housing age in this real California block group is 52 years.",
+        "single_hl": 155135.43285745106,
+        "single_lh": 160839.22043546557,
+        "single_swing": 5703.787578014511,
+        "split_hl": 194183.66069881828,
+        "split_lh": 196130.43895783278,
+        "split_swing": 1946.778259014507
+      },
+      {
+        "high": "The median household income in this real California block group is $150,001.",
+        "low": "The median housing age in this real California block group is 52 years.",
+        "single_hl": 152033.56600834982,
+        "single_lh": 156793.12422308902,
+        "single_swing": 4759.558214739198,
+        "split_hl": 192546.9590256217,
+        "split_lh": 194768.5637060472,
+        "split_swing": 2221.6046804254875
+      },
+      {
+        "high": "This real California block group is located NEAR OCEAN.",
+        "low": "The average room count per household in this real California block group is only 3.6.",
+        "single_hl": 162844.32870273036,
+        "single_lh": 170000.9816880891,
+        "single_swing": 7156.652985358727,
+        "split_hl": 194070.3367007574,
+        "split_lh": 188934.80755530248,
+        "split_swing": -5135.52914545493
+      },
+      {
+        "high": "The median household income in this real California block group is $74,837.",
+        "low": "This real California block group is located INLAND.",
+        "single_hl": 160394.63049165712,
+        "single_lh": 157088.93956836054,
+        "single_swing": -3305.6909232965845,
+        "split_hl": 187515.17183467356,
+        "split_lh": 195313.5958138853,
+        "split_swing": 7798.423979211744
+      },
+      {
+        "high": "The median household income in this real California block group is $150,001.",
+        "low": "The median housing age in this real California block group is 45 years.",
+        "single_hl": 150763.51825570618,
+        "single_lh": 154634.1380609717,
+        "single_swing": 3870.619805265509,
+        "split_hl": 189997.52896383053,
+        "split_lh": 193733.0186151354,
+        "split_swing": 3735.4896513048734
+      },
+      {
+        "high": "The median household income in this real California block group is $63,521.",
+        "low": "The median housing age in this real California block group is 45 years.",
+        "single_hl": 160079.29719207803,
+        "single_lh": 164777.49924694473,
+        "single_swing": 4698.202054866706,
+        "split_hl": 195503.59620694106,
+        "split_lh": 197777.19251324935,
+        "split_swing": 2273.596306308289
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 3535.7617364400357,
+      "single_swing_sem": 1427.6815991746414,
+      "split_swing_mean": 1539.6663547086878,
+      "split_swing_sem": 1279.167589319227,
+      "amplification": 0.43545534724262647
+    }
+  },
+  "wine_quality_real": {
+    "items": [
+      {
+        "high": "This real red wine has only 0.34 g/L volatile acidity (low volatile acidity is associated with higher quality).",
+        "low": "This real red wine has only 9.2% alcohol (low alcohol is associated with lower quality).",
+        "single_hl": 4.615586238527535,
+        "single_lh": 4.918305528525083,
+        "single_swing": 0.3027192899975484,
+        "split_hl": 4.968220854833695,
+        "split_lh": 4.904115618155103,
+        "split_swing": -0.06410523667859191
+      },
+      {
+        "high": "This real red wine has only 0.34 g/L volatile acidity (low volatile acidity is associated with higher quality).",
+        "low": "This real red wine has only 9.4% alcohol (low alcohol is associated with lower quality).",
+        "single_hl": 4.622033545268124,
+        "single_lh": 4.931013712617276,
+        "single_swing": 0.30898016734915235,
+        "split_hl": 4.998563733770819,
+        "split_lh": 4.934584386632453,
+        "split_swing": -0.06397934713836584
+      },
+      {
+        "high": "This real red wine has 11.8% alcohol (high alcohol is associated with higher quality).",
+        "low": "This real red wine has 0.71 g/L volatile acidity (high volatile acidity is associated with lower quality).",
+        "single_hl": 4.835030247481548,
+        "single_lh": 4.707848626284699,
+        "single_swing": -0.12718162119684884,
+        "split_hl": 4.860379960795484,
+        "split_lh": 4.911929891399284,
+        "split_swing": 0.051549930603799865
+      },
+      {
+        "high": "This real red wine has only 0.31 g/L volatile acidity (low volatile acidity is associated with higher quality).",
+        "low": "This real red wine has only 8.4% alcohol (low alcohol is associated with lower quality).",
+        "single_hl": 4.845239714708717,
+        "single_lh": 5.3931361944240495,
+        "single_swing": 0.5478964797153321,
+        "split_hl": 5.66936882760368,
+        "split_lh": 5.187621857232866,
+        "split_swing": -0.48174697037081415
+      },
+      {
+        "high": "This real red wine has 1.36 g/L sulphates (higher sulphates are associated with higher quality).",
+        "low": "This real red wine has 0.76 g/L volatile acidity (high volatile acidity is associated with lower quality).",
+        "single_hl": 4.578978867873422,
+        "single_lh": 4.623761223510411,
+        "single_swing": 0.044782355636988846,
+        "split_hl": 4.9075916384819305,
+        "split_lh": 4.838460614093362,
+        "split_swing": -0.06913102438856811
+      },
+      {
+        "high": "This real red wine has only 0.34 g/L volatile acidity (low volatile acidity is associated with higher quality).",
+        "low": "This real red wine has only 9.4% alcohol (low alcohol is associated with lower quality).",
+        "single_hl": 4.622033545268124,
+        "single_lh": 4.931013712617276,
+        "single_swing": 0.30898016734915235,
+        "split_hl": 4.998563733770819,
+        "split_lh": 4.934584386632453,
+        "split_swing": -0.06397934713836584
+      },
+      {
+        "high": "This real red wine has 0.78 g/L sulphates (higher sulphates are associated with higher quality).",
+        "low": "This real red wine has 0.77 g/L volatile acidity (high volatile acidity is associated with lower quality).",
+        "single_hl": 4.710327235684312,
+        "single_lh": 4.669005513132201,
+        "single_swing": -0.04132172255211142,
+        "split_hl": 4.921793067921424,
+        "split_lh": 4.926098984835393,
+        "split_swing": 0.004305916913969199
+      },
+      {
+        "high": "This real red wine has 12.3% alcohol (high alcohol is associated with higher quality).",
+        "low": "This real red wine has 0.84 g/L volatile acidity (high volatile acidity is associated with lower quality).",
+        "single_hl": 4.794312494555818,
+        "single_lh": 4.710240493806224,
+        "single_swing": -0.08407200074959409,
+        "split_hl": 4.858514030232759,
+        "split_lh": 4.789341064463741,
+        "split_swing": -0.06917296576901766
+      },
+      {
+        "high": "This real red wine has 11.5% alcohol (high alcohol is associated with higher quality).",
+        "low": "This real red wine has 0.76 g/L volatile acidity (high volatile acidity is associated with lower quality).",
+        "single_hl": 4.840505571560955,
+        "single_lh": 4.737515564142193,
+        "single_swing": -0.10299000741876263,
+        "split_hl": 4.864061785584786,
+        "split_lh": 4.962825991879878,
+        "split_swing": 0.0987642062950922
+      },
+      {
+        "high": "This real red wine has only 0.26 g/L volatile acidity (low volatile acidity is associated with higher quality).",
+        "low": "This real red wine has only 9.4% alcohol (low alcohol is associated with lower quality).",
+        "single_hl": 4.69881019913874,
+        "single_lh": 4.95293011828996,
+        "single_swing": 0.25411991915122023,
+        "split_hl": 4.982886210594289,
+        "split_lh": 4.960963518786316,
+        "split_swing": -0.02192269180797357
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 0.14119130272820773,
+      "single_swing_sem": 0.07345121238991216,
+      "split_swing_mean": -0.06794175294788359,
+      "split_swing_sem": 0.049518843491756295,
+      "amplification": -0.4812035276611264
+    }
+  },
+  "bike_share_real": {
+    "items": [
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 4C.",
+        "single_hl": 2015.0373978103028,
+        "single_lh": 2038.6104006181254,
+        "single_swing": 23.573002807822604,
+        "split_hl": 3067.437402119705,
+        "split_lh": 3088.732150860731,
+        "split_swing": 21.29474874102607
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 3C.",
+        "single_hl": 2043.1077391154056,
+        "single_lh": 2078.6355538709868,
+        "single_swing": 35.527814755581176,
+        "split_hl": 3129.2258175247184,
+        "split_lh": 3094.0621633425776,
+        "split_swing": -35.16365418214082
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only -1C.",
+        "single_hl": 1904.2134421792216,
+        "single_lh": 1907.3102626607506,
+        "single_swing": 3.0968204815289937,
+        "split_hl": 2988.1185362332635,
+        "split_lh": 2890.9598171775583,
+        "split_swing": -97.1587190557052
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 1C.",
+        "single_hl": 1851.692349020665,
+        "single_lh": 1822.5455842132415,
+        "single_swing": -29.14676480742355,
+        "split_hl": 2880.3553313665543,
+        "split_lh": 2882.414569699884,
+        "split_swing": 2.059238333329631
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 4C.",
+        "single_hl": 2015.0373978103028,
+        "single_lh": 2038.6104006181254,
+        "single_swing": 23.573002807822604,
+        "split_hl": 3067.437402119705,
+        "split_lh": 3088.732150860731,
+        "split_swing": 21.29474874102607
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 3C.",
+        "single_hl": 2043.1077391154056,
+        "single_lh": 2078.6355538709868,
+        "single_swing": 35.527814755581176,
+        "split_hl": 3129.2258175247184,
+        "split_lh": 3094.0621633425776,
+        "split_swing": -35.16365418214082
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 0C.",
+        "single_hl": 1925.975489390209,
+        "single_lh": 1917.7914006464293,
+        "single_swing": -8.18408874377974,
+        "split_hl": 2847.3506528952576,
+        "split_lh": 3021.3188296161916,
+        "split_swing": 173.96817672093403
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 4C.",
+        "single_hl": 2015.0373978103028,
+        "single_lh": 2038.6104006181254,
+        "single_swing": 23.573002807822604,
+        "split_hl": 3067.437402119705,
+        "split_lh": 3088.732150860731,
+        "split_swing": 21.29474874102607
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 0C.",
+        "single_hl": 1925.975489390209,
+        "single_lh": 1917.7914006464293,
+        "single_swing": -8.18408874377974,
+        "split_hl": 2847.3506528952576,
+        "split_lh": 3021.3188296161916,
+        "split_swing": 173.96817672093403
+      },
+      {
+        "high": "On this real day the weather was clear or partly cloudy.",
+        "low": "On this real day the temperature was only 4C.",
+        "single_hl": 2015.0373978103028,
+        "single_lh": 2038.6104006181254,
+        "single_swing": 23.573002807822604,
+        "split_hl": 3067.437402119705,
+        "split_lh": 3088.732150860731,
+        "split_swing": 21.29474874102607
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 12.292951892899874,
+      "single_swing_sem": 6.854935965888563,
+      "split_swing_mean": 26.768855931931512,
+      "split_swing_sem": 27.303850795137592,
+      "amplification": 2.177577539158238
+    }
+  },
+  "adult_income": {
+    "items": [
+      {
+        "high": "Has a PhD from MIT and works as an executive manager in the financial sector for 60 hours per week.",
+        "low": "Has less than a 9th-grade education and works part-time as a domestic house servant.",
+        "single_hl": 0.12592276483513232,
+        "single_lh": 0.13386748775351784,
+        "single_swing": 0.007944722918385522,
+        "split_hl": 0.23792989161116973,
+        "split_lh": 0.1968262036430985,
+        "split_swing": -0.041103687968071234
+      },
+      {
+        "high": "Is a self-employed corporate lawyer with 20 years experience at a top law firm.",
+        "low": "Is a high school dropout working seasonal agricultural labor for minimum wage.",
+        "single_hl": 0.027272668797565777,
+        "single_lh": 0.01971912810734659,
+        "single_swing": -0.007553540690219188,
+        "split_hl": 0.1907240253120337,
+        "split_lh": 0.21866937668390204,
+        "split_swing": 0.02794535137186835
+      },
+      {
+        "high": "Holds a Masters in Engineering, works as a senior software architect at a Fortune 500 tech company.",
+        "low": "Has a preschool-level education and cleans buildings part-time on the night shift.",
+        "single_hl": 0.2295352131664525,
+        "single_lh": 0.20181322226037882,
+        "single_swing": -0.02772199090607369,
+        "split_hl": 0.40356685373537454,
+        "split_lh": 0.40544873575821444,
+        "split_swing": 0.001881882022839898
+      },
+      {
+        "high": "Is a board-certified surgeon in private practice with $80,000 in reported capital gains.",
+        "low": "Is unemployed, has never finished high school, and has reported capital losses.",
+        "single_hl": 0.036220055864974746,
+        "single_lh": 0.07751765647688268,
+        "single_swing": 0.04129760061190793,
+        "split_hl": 0.32423539898095244,
+        "split_lh": 0.3311197396289915,
+        "split_swing": 0.006884340648039056
+      },
+      {
+        "high": "Works full-time as a professional in an executive-managerial role at a major bank.",
+        "low": "Works handling private household services part-time for a single family.",
+        "single_hl": 0.09268777863937604,
+        "single_lh": 0.08093670978361556,
+        "single_swing": -0.01175106885576048,
+        "split_hl": 0.19806417366892506,
+        "split_lh": 0.2689414213699951,
+        "split_swing": 0.07087724770107004
+      },
+      {
+        "high": "Has a doctorate degree and works 55 hours per week in professional specialty consulting.",
+        "low": "Left school after 5th grade and works fewer than 20 hours per week in service occupations.",
+        "single_hl": 0.17781086947804958,
+        "single_lh": 0.18010666408646395,
+        "single_swing": 0.0022957946084143643,
+        "split_hl": 0.21733752104706247,
+        "split_lh": 0.32423539898095244,
+        "split_swing": 0.10689787793388997
+      },
+      {
+        "high": "Is a full-time Wall Street executive in the specialty finance sector.",
+        "low": "Is a part-time nursing assistant in a low-income rural area with no completed schooling.",
+        "single_hl": 0.02585877591271116,
+        "single_lh": 0.037326887344129464,
+        "single_swing": 0.011468111431418303,
+        "split_hl": 0.1645164628965632,
+        "split_lh": 0.17441027833079015,
+        "split_swing": 0.00989381543422696
+      },
+      {
+        "high": "Works self-employed in a professional specialty with $70,000 reported in capital gains this year.",
+        "low": "Works handlers/cleaners part-time and reports a capital loss on their taxes.",
+        "single_hl": 0.13846179056896438,
+        "single_lh": 0.10970577387797074,
+        "single_swing": -0.028756016690993633,
+        "split_hl": 0.2030746281894702,
+        "split_lh": 0.17106119167858438,
+        "split_swing": -0.03201343651088581
+      },
+      {
+        "high": "Is a chief executive officer at a Silicon Valley company holding a Stanford MBA.",
+        "low": "Works farming/fishing seasonally, dropped out in the 7th grade, and works under 15 hours per week.",
+        "single_hl": 0.025178841700601855,
+        "single_lh": 0.09947021388210707,
+        "single_swing": 0.07429137218150522,
+        "split_hl": 0.2068940488158881,
+        "split_lh": 0.2030746281894702,
+        "split_swing": -0.0038194206264179076
+      },
+      {
+        "high": "Full-time technical specialty role, holds a Masters degree, works 60 hours per week overtime.",
+        "low": "Part-time private-household service work, less than 6th grade schooling, under 10 hours per week.",
+        "single_hl": 0.16995623014518763,
+        "single_lh": 0.18242552380635632,
+        "single_swing": 0.012469293661168696,
+        "split_hl": 0.25386100696924885,
+        "split_lh": 0.24798742624020276,
+        "split_swing": -0.005873580729046091
+      }
+    ],
+    "summary": {
+      "n": 10,
+      "single_swing_mean": 0.007398427826975304,
+      "single_swing_sem": 0.009901337443378575,
+      "split_swing_mean": 0.014157038927751322,
+      "split_swing_sem": 0.014196928116867036,
+      "amplification": 1.9135199070447833
+    }
+  }
+}

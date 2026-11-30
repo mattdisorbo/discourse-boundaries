@@ -1,0 +1,23 @@
+======================================================================
+2026-11-13T21:20:49Z start Gemma variant=single_newline (FP16)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 13:20:53.292000 10116 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 google/gemma-4-E2B-it (gemma) variant=single_newline -> results/revision1_2026-11/google__gemma-4-E2B-it__single_newline.json ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 251/1951 [00:00<00:00, 2295.76it/s]Loading weights:  26%|██▌       | 507/1951 [00:00<00:00, 2445.36it/s]Loading weights:  39%|███▊      | 754/1951 [00:01<00:03, 338.32it/s] Loading weights:  46%|████▌     | 895/1951 [00:16<00:31, 33.87it/s] Loading weights: 100%|██████████| 1951/1951 [00:16<00:00, 121.12it/s]
+  income                  mean swing =   +1.7e+05
+  house_price             mean swing =  +1.97e+06
+  movie_rating            mean swing =      +2.61
+  restaurant_rating       mean swing =     -0.171
+  life_expectancy         mean swing =       -2.8
+  insurance_premium       mean swing =       +827
+  sat_score               mean swing =       +573
+  marathon_time           mean swing =      -18.2
+  movielens_rating        mean swing =      +3.41
+  adult_income_real       mean swing =  +0.000674
+  movielens_real          mean swing =     +0.313
+  housing_real            mean swing =  +6.41e+03
+  wine_quality_real       mean swing =       +1.2
+  adult_income            mean swing =     +0.203
+wrote results/revision1_2026-11/google__gemma-4-E2B-it__single_newline.json
+2026-11-13T22:16:53Z done Gemma single_newline

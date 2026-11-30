@@ -1,0 +1,20 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 21:06:44.701000 32749 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 google/gemma-4-E2B-it (gemma) variant=split_ack -> results/revision1_2026-11/google__gemma-4-E2B-it__split_ack.json ===
+  device=cpu dtype=torch.float16
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 282/1951 [00:00<00:00, 2807.25it/s]Loading weights:  29%|██▉       | 563/1951 [00:00<00:00, 2750.92it/s]Loading weights:  43%|████▎     | 839/1951 [00:15<00:27, 40.44it/s]  Loading weights: 100%|██████████| 1951/1951 [00:15<00:00, 128.25it/s]
+  income                  mean swing =  +3.69e+05
+  house_price             mean swing =  +4.58e+06
+  movie_rating            mean swing =      +4.78
+  restaurant_rating       mean swing =      +3.76
+  life_expectancy         mean swing =      -3.45
+  insurance_premium       mean swing =  +4.16e+03
+  sat_score               mean swing =       +783
+  marathon_time           mean swing =      -30.4
+  movielens_rating        mean swing =         +4
+  adult_income_real       mean swing =     +0.521
+  movielens_real          mean swing =       +1.3
+  housing_real            mean swing =  +7.42e+04
+  wine_quality_real       mean swing =      +1.87
+  adult_income            mean swing =         +1
+wrote results/revision1_2026-11/google__gemma-4-E2B-it__split_ack.json

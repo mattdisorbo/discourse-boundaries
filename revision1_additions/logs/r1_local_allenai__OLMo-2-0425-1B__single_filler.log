@@ -1,0 +1,23 @@
+======================================================================
+2026-11-14T03:30:15Z start OLMo variant=single_filler (sequential)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 19:30:19.002000 26578 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 allenai/OLMo-2-0425-1B (qwen) variant=single_filler -> results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_filler.json ===
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:00<00:39,  4.50it/s]Loading weights:   1%|          | 2/179 [00:00<01:18,  2.26it/s]Loading weights:  50%|█████     | 90/179 [00:00<00:00, 139.54it/s]Loading weights:  70%|███████   | 126/179 [00:01<00:00, 109.45it/s]Loading weights:  84%|████████▍ | 151/179 [00:01<00:00, 81.50it/s] Loading weights: 100%|██████████| 179/179 [00:02<00:00, 89.32it/s]
+  income                  mean swing =  +1.17e+04
+  house_price             mean swing =   +7.4e+04
+  movie_rating            mean swing =   +0.00985
+  restaurant_rating       mean swing =    +0.0235
+  life_expectancy         mean swing =     -0.161
+  insurance_premium       mean swing =      +39.1
+  sat_score               mean swing =      -8.12
+  marathon_time           mean swing =      -2.81
+  movielens_rating        mean swing =    -0.0408
+  adult_income_real       mean swing =  +0.000271
+  movielens_real          mean swing =    +0.0487
+  housing_real            mean swing =  +1.53e+03
+  wine_quality_real       mean swing =    +0.0269
+  adult_income            mean swing =   +0.00086
+wrote results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_filler.json
+2026-11-14T03:32:49Z done OLMo single_filler

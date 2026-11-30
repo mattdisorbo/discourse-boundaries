@@ -1,0 +1,20 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+=== revision1 Qwen/Qwen2.5-1.5B-Instruct (qwen) variant=single_newline -> results/revision1_2026-11/Qwen__Qwen2.5-1.5B-Instruct__single_newline.json ===
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<04:23,  1.28it/s]Loading weights:  58%|█████▊    | 195/338 [00:00<00:00, 296.68it/s]Loading weights:  89%|████████▉ | 300/338 [00:01<00:00, 250.20it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 154.41it/s]
+  income                  mean swing =  +1.37e+05
+  house_price             mean swing =  +1.77e+06
+  movie_rating            mean swing =     +0.922
+  restaurant_rating       mean swing =     +0.293
+  life_expectancy         mean swing =      +1.35
+  insurance_premium       mean swing =  +1.01e+03
+  sat_score               mean swing =       +232
+  marathon_time           mean swing =      -1.18
+  movielens_rating        mean swing =      +1.15
+  adult_income_real       mean swing =   -0.00592
+  movielens_real          mean swing =      -1.14
+  housing_real            mean swing =  +6.68e+04
+  wine_quality_real       mean swing =     -0.513
+  adult_income            mean swing =   -0.00871
+wrote results/revision1_2026-11/Qwen__Qwen2.5-1.5B-Instruct__single_newline.json
+2026-11-13T18:04:50Z done Qwen/Qwen2.5-1.5B-Instruct single_newline

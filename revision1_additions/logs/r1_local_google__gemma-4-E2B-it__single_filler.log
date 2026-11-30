@@ -1,0 +1,27 @@
+======================================================================
+2026-11-13T19:56:58Z start Gemma variant=single_filler (FP16)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 11:57:02.413000 3037 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 google/gemma-4-E2B-it (gemma) variant=single_filler -> results/revision1_2026-11/google__gemma-4-E2B-it__single_filler.json ===
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   5%|▍         | 91/1951 [00:00<00:02, 887.29it/s]Loading weights:  10%|▉         | 189/1951 [00:00<00:01, 936.29it/s]Loading weights:  17%|█▋        | 339/1951 [00:00<00:01, 1189.22it/s]Loading weights:  26%|██▌       | 499/1951 [00:00<00:01, 1293.06it/s]Loading weights:  35%|███▍      | 677/1951 [00:00<00:00, 1455.68it/s]Loading weights:  42%|████▏     | 823/1951 [00:15<00:38, 28.97it/s]  Loading weights: 100%|██████████| 1951/1951 [00:15<00:00, 125.75it/s]
+2026-11-13 13:17:41.765 Python[3037:68552] Error creating directory 
+ The volume ‚ÄúMacintosh HD‚Äù is out of space. You can‚Äôt save the file ‚Äúmpsgraph-3037-2026-11-13_13_17_41-2128408305‚Äù because the volume ‚ÄúMacintosh HD‚Äù is out of space.
+2026-11-13 13:17:41.803 Python[3037:68552] Error creating directory 
+ The volume ‚ÄúMacintosh HD‚Äù is out of space. You can‚Äôt save the file ‚Äúmpsgraph-3037-2026-11-13_13_17_41-1252508218‚Äù because the volume ‚ÄúMacintosh HD‚Äù is out of space.
+  income                  mean swing =  +1.56e+05
+  house_price             mean swing =  +1.39e+06
+  movie_rating            mean swing =      +1.01
+  restaurant_rating       mean swing =     +0.132
+  life_expectancy         mean swing =         -5
+  insurance_premium       mean swing =       -201
+  sat_score               mean swing =       +218
+  marathon_time           mean swing =      -15.9
+  movielens_rating        mean swing =      +2.72
+  adult_income_real       mean swing =  +0.000411
+  movielens_real          mean swing =     +0.101
+  housing_real            mean swing =  +4.83e+03
+  wine_quality_real       mean swing =     +0.752
+  adult_income            mean swing =     +0.279
+wrote results/revision1_2026-11/google__gemma-4-E2B-it__single_filler.json
+2026-11-13T21:20:44Z done Gemma single_filler

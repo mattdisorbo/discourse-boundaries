@@ -1,0 +1,20 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+`torch_dtype` is deprecated! Use `dtype` instead!
+=== revision1 Qwen/Qwen2.5-1.5B-Instruct (qwen) variant=single_filler -> results/revision1_2026-11/Qwen__Qwen2.5-1.5B-Instruct__single_filler.json ===
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:02<12:33,  2.24s/it]Loading weights:  54%|█████▍    | 183/338 [00:02<00:01, 98.37it/s]Loading weights:  65%|██████▌   | 220/338 [00:03<00:01, 91.66it/s]Loading weights:  72%|███████▏  | 244/338 [00:03<00:01, 82.60it/s]Loading weights:  77%|███████▋  | 261/338 [00:03<00:00, 81.70it/s]Loading weights:  83%|████████▎ | 279/338 [00:03<00:00, 76.82it/s]Loading weights:  86%|████████▌ | 291/338 [00:04<00:00, 80.77it/s]Loading weights:  90%|████████▉ | 303/338 [00:04<00:00, 73.01it/s]Loading weights:  93%|█████████▎| 313/338 [00:04<00:00, 73.59it/s]Loading weights:  95%|█████████▌| 322/338 [00:04<00:00, 74.30it/s]Loading weights:  98%|█████████▊| 331/338 [00:04<00:00, 70.62it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 71.67it/s]
+  income                  mean swing =  +6.93e+04
+  house_price             mean swing =  +1.65e+06
+  movie_rating            mean swing =       +1.3
+  restaurant_rating       mean swing =       +1.4
+  life_expectancy         mean swing =     -0.841
+  insurance_premium       mean swing =       +935
+  sat_score               mean swing =       +383
+  marathon_time           mean swing =      -3.88
+  movielens_rating        mean swing =      +2.46
+  adult_income_real       mean swing =    +0.0158
+  movielens_real          mean swing =       -1.4
+  housing_real            mean swing =  +4.56e+04
+  wine_quality_real       mean swing =       -0.4
+  adult_income            mean swing =     +0.117
+wrote results/revision1_2026-11/Qwen__Qwen2.5-1.5B-Instruct__single_filler.json
+2026-11-13T18:00:58Z done Qwen/Qwen2.5-1.5B-Instruct single_filler

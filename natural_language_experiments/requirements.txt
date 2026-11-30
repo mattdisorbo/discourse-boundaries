@@ -1,0 +1,11 @@
+# Pinned Python dependencies for reproducing the paper's natural-language
+# experiments. Match the versions we ran on the AMD MI210 cluster.
+torch==2.4.0
+transformers==4.44.2
+tokenizers==0.19.1
+numpy==1.26.4
+matplotlib==3.9.2
+datasets==2.21.0
+huggingface-hub==0.24.6
+safetensors==0.4.5
+tqdm==4.66.5

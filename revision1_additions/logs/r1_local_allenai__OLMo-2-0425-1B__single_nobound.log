@@ -1,0 +1,23 @@
+======================================================================
+2026-11-14T03:27:35Z start OLMo variant=single_nobound (sequential)
+======================================================================
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1113 19:27:38.809000 26325 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+=== revision1 allenai/OLMo-2-0425-1B (qwen) variant=single_nobound -> results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_nobound.json ===
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:01<04:50,  1.63s/it]Loading weights:  39%|███▊      | 69/179 [00:01<00:02, 51.25it/s]Loading weights:  50%|█████     | 90/179 [00:02<00:01, 55.68it/s]Loading weights:  59%|█████▊    | 105/179 [00:02<00:01, 50.06it/s]Loading weights:  65%|██████▍   | 116/179 [00:02<00:01, 51.53it/s]Loading weights:  70%|██████▉   | 125/179 [00:02<00:01, 49.04it/s]Loading weights:  75%|███████▌  | 135/179 [00:03<00:00, 47.26it/s]Loading weights:  82%|████████▏ | 146/179 [00:03<00:00, 51.00it/s]Loading weights:  88%|████████▊ | 157/179 [00:03<00:00, 53.58it/s]Loading weights:  94%|█████████▍| 168/179 [00:03<00:00, 56.57it/s]Loading weights: 100%|██████████| 179/179 [00:03<00:00, 48.25it/s]
+  income                  mean swing =  +1.01e+04
+  house_price             mean swing =  +5.69e+04
+  movie_rating            mean swing =    +0.0815
+  restaurant_rating       mean swing =     +0.038
+  life_expectancy         mean swing =     +0.127
+  insurance_premium       mean swing =      +47.5
+  sat_score               mean swing =      -4.64
+  marathon_time           mean swing =      -3.08
+  movielens_rating        mean swing =     +0.054
+  adult_income_real       mean swing =  +1.85e-05
+  movielens_real          mean swing =    +0.0448
+  housing_real            mean swing =  +1.15e+03
+  wine_quality_real       mean swing =    +0.0231
+  adult_income            mean swing =  +0.000946
+wrote results/revision1_2026-11/allenai__OLMo-2-0425-1B__single_nobound.json
+2026-11-14T03:30:10Z done OLMo single_nobound
