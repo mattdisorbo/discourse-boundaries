@@ -3,7 +3,7 @@
 Code, data, and logs for the paper:
 
 > **Discourse Boundaries Shape Context Retrieval in Language Models.**
-> Matt Disorbo, Kieran Murphy, Harang Ju. arXiv, 2026.
+> Matthew DosSantos DiSorbo, Kieran Murphy, Harang Ju. arXiv, 2026.
 
 Reproduces the three experimental sections of the paper.
 
@@ -52,7 +52,7 @@ Released under the MIT License. See [LICENSE](LICENSE).
 ```bibtex
 @article{disorbo2026discourse,
   title={Discourse Boundaries Shape Context Retrieval in Language Models},
-  author={Disorbo, Matt and Murphy, Kieran and Ju, Harang},
+  author={DosSantos DiSorbo, Matthew and Murphy, Kieran and Ju, Harang},
   year={2026},
   journal={arXiv preprint}
 }
